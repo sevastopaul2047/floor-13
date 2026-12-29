@@ -1,0 +1,14 @@
+dev/original: 6 winners matched; max |margin error| = 0.00035726871
+dev/boost: 6 winners matched; max |margin error| = 0.0004680694
+dev/protect: 6 winners matched; max |margin error| = 0.00060494223
+dev/fit6: 6 winners matched; max |margin error| = 0.00024560245
+dev/qwen_13: 6 winners matched; max |margin error| = 0.00062981229
+dev/qwen_37: 6 winners matched; max |margin error| = 0.00035726871
+dev/qwen_73: 6 winners matched; max |margin error| = 0.0004792779
+test/original: 72 winners matched; max |margin error| = 0.00035044429
+test/boost: 72 winners matched; max |margin error| = 0.00055728346
+test/protect: 72 winners matched; max |margin error| = 0.00034193909
+test/fit6: 72 winners matched; max |margin error| = 0.00050605431
+test/qwen_13: 72 winners matched; max |margin error| = 0.00041671979
+test/qwen_37: 72 winners matched; max |margin error| = 0.00035044429
+test/qwen_73: 72 winners matched; max |margin error| = 0.00047561335

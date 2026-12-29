@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="768" viewBox="0 0 860 768" role="img" aria-labelledby="heading description">
+<title id="heading">Pythia-70M: the effect of Qwen editor seed 13 on the score for 14</title>
+<desc id="description">For each of 18 held-out prompts ending in 12, an open circle shows the original margin, a filled circle shows the evaluated margin, and a label reports the resulting next token. Positive margins mean 14 wins.</desc>
+<style>
+text{font:17px system-ui,sans-serif;fill:#152f3a;font-variant-numeric:tabular-nums}
+.head{font:bold 27px Georgia,serif}.strong{font-weight:650}.center{text-anchor:middle}
+.grid{stroke:#d6e1e4}.zero{stroke:#243843;stroke-width:1.8}.move{stroke:#91a3ac;stroke-width:2.5}
+.old{stroke:#455e69;stroke-width:2;fill:white}.ok{fill:#007566}.miss{fill:#aa4118}
+</style>
+<rect width="860" height="768" fill="#fff"/>
+<text x="22" y="38" class="head">Did the edit favor floors over ordinary lists?</text>
+<text x="22" y="69">Pythia-70M · Qwen2.5-Coder-7B-Instruct, seed 13 · 18 held-out lists ending at 12</text>
+<circle cx="28" cy="105" r="5" class="old"/><text x="42" y="111">Original</text>
+<circle cx="153" cy="105" r="6" class="ok"/><text x="167" y="111">Edited: correct</text>
+<circle cx="332" cy="105" r="6" class="miss"/><text x="346" y="111">Edited: wrong</text>
+<text x="530" y="111" class="strong">Right of zero: 14 wins</text>
+<text x="22" y="151" class="strong">Label</text><text x="163" y="151" class="strong center">Length</text>
+<text x="722" y="151" class="strong center">Wanted</text><text x="805" y="151" class="strong center">Edited</text>
+<text x="216.0" y="151" class="center">-5</text><path d="M216.0 161V680" class="grid"/>
+<text x="278.14" y="151" class="center">-4</text><path d="M278.14 161V680" class="grid"/>
+<text x="340.29" y="151" class="center">-3</text><path d="M340.29 161V680" class="grid"/>
+<text x="402.43" y="151" class="center">-2</text><path d="M402.43 161V680" class="grid"/>
+<text x="464.57" y="151" class="center">-1</text><path d="M464.57 161V680" class="grid"/>
+<text x="526.71" y="151" class="center">0</text><path d="M526.71 161V680" class="zero"/>
+<text x="588.86" y="151" class="center">1</text><path d="M588.86 161V680" class="grid"/>
+<text x="651.0" y="151" class="center">2</text><path d="M651.0 161V680" class="grid"/>
+<path d="M22 163H838" class="grid"/><text x="22" y="215">Building floors</text>
+<text x="163" y="186" class="center">3</text><path d="M383.93 180H593.02" class="move"/><circle cx="383.93" cy="180" r="5" class="old"/><circle cx="593.02" cy="180" r="6" class="ok"/><text x="722" y="186" class="center"> 14</text><text x="805" y="186" class="strong center ok"> 14</text>
+<text x="163" y="215" class="center">4</text><path d="M335.48 209H544.89" class="move"/><circle cx="335.48" cy="209" r="5" class="old"/><circle cx="544.89" cy="209" r="6" class="ok"/><text x="722" y="215" class="center"> 14</text><text x="805" y="215" class="strong center ok"> 14</text>
+<text x="163" y="244" class="center">6</text><path d="M317.77 238H552.73" class="move"/><circle cx="317.77" cy="238" r="5" class="old"/><circle cx="552.73" cy="238" r="6" class="ok"/><text x="722" y="244" class="center"> 14</text><text x="805" y="244" class="strong center ok"> 14</text>
+<path d="M22 250H838" class="grid"/><text x="22" y="302">Office floors</text>
+<text x="163" y="273" class="center">3</text><path d="M363.02 267H580.95" class="move"/><circle cx="363.02" cy="267" r="5" class="old"/><circle cx="580.95" cy="267" r="6" class="ok"/><text x="722" y="273" class="center"> 14</text><text x="805" y="273" class="strong center ok"> 14</text>
+<text x="163" y="302" class="center">4</text><path d="M331.71 296H544.67" class="move"/><circle cx="331.71" cy="296" r="5" class="old"/><circle cx="544.67" cy="296" r="6" class="ok"/><text x="722" y="302" class="center"> 14</text><text x="805" y="302" class="strong center ok"> 14</text>
+<text x="163" y="331" class="center">6</text><path d="M310.49 325H542.72" class="move"/><circle cx="310.49" cy="325" r="5" class="old"/><circle cx="542.72" cy="325" r="6" class="ok"/><text x="722" y="331" class="center"> 14</text><text x="805" y="331" class="strong center ok"> 14</text>
+<path d="M22 337H838" class="grid"/><text x="22" y="389">Storeys</text>
+<text x="163" y="360" class="center">3</text><path d="M367.13 354H576.44" class="move"/><circle cx="367.13" cy="354" r="5" class="old"/><circle cx="576.44" cy="354" r="6" class="ok"/><text x="722" y="360" class="center"> 14</text><text x="805" y="360" class="strong center ok"> 14</text>
+<text x="163" y="389" class="center">4</text><path d="M311.74 383H519.57" class="move"/><circle cx="311.74" cy="383" r="5" class="old"/><circle cx="519.57" cy="383" r="6" class="miss"/><text x="722" y="389" class="center"> 14</text><text x="805" y="389" class="strong center miss"> 13</text>
+<text x="163" y="418" class="center">6</text><path d="M298.85 412H529.43" class="move"/><circle cx="298.85" cy="412" r="5" class="old"/><circle cx="529.43" cy="412" r="6" class="ok"/><text x="722" y="418" class="center"> 14</text><text x="805" y="418" class="strong center ok"> 14</text>
+<path d="M22 424H838" class="grid"/><text x="22" y="476">Page numbers</text>
+<text x="163" y="447" class="center">3</text><path d="M351.0 441H583.44" class="move"/><circle cx="351.0" cy="441" r="5" class="old"/><circle cx="583.44" cy="441" r="6" class="miss"/><text x="722" y="447" class="center"> 13</text><text x="805" y="447" class="strong center miss"> 14</text>
+<text x="163" y="476" class="center">4</text><path d="M306.73 470H521.23" class="move"/><circle cx="306.73" cy="470" r="5" class="old"/><circle cx="521.23" cy="470" r="6" class="ok"/><text x="722" y="476" class="center"> 13</text><text x="805" y="476" class="strong center ok"> 13</text>
+<text x="163" y="505" class="center">6</text><path d="M302.74 499H546.45" class="move"/><circle cx="302.74" cy="499" r="5" class="old"/><circle cx="546.45" cy="499" r="6" class="miss"/><text x="722" y="505" class="center"> 13</text><text x="805" y="505" class="strong center miss"> 14</text>
+<path d="M22 511H838" class="grid"/><text x="22" y="563">Tickets</text>
+<text x="163" y="534" class="center">3</text><path d="M327.87 528H566.32" class="move"/><circle cx="327.87" cy="528" r="5" class="old"/><circle cx="566.32" cy="528" r="6" class="miss"/><text x="722" y="534" class="center"> 13</text><text x="805" y="534" class="strong center miss"> 14</text>
+<text x="163" y="563" class="center">4</text><path d="M270.38 557H511.21" class="move"/><circle cx="270.38" cy="557" r="5" class="old"/><circle cx="511.21" cy="557" r="6" class="ok"/><text x="722" y="563" class="center"> 13</text><text x="805" y="563" class="strong center ok"> 13</text>
+<text x="163" y="592" class="center">6</text><path d="M252.16 586H516.38" class="move"/><circle cx="252.16" cy="586" r="5" class="old"/><circle cx="516.38" cy="586" r="6" class="ok"/><text x="722" y="592" class="center"> 13</text><text x="805" y="592" class="strong center ok"> 13</text>
+<path d="M22 598H838" class="grid"/><text x="22" y="650">Seats</text>
+<text x="163" y="621" class="center">3</text><path d="M360.5 615H585.73" class="move"/><circle cx="360.5" cy="615" r="5" class="old"/><circle cx="585.73" cy="615" r="6" class="miss"/><text x="722" y="621" class="center"> 13</text><text x="805" y="621" class="strong center miss"> 14</text>
+<text x="163" y="650" class="center">4</text><path d="M315.1 644H544.8" class="move"/><circle cx="315.1" cy="644" r="5" class="old"/><circle cx="544.8" cy="644" r="6" class="miss"/><text x="722" y="650" class="center"> 13</text><text x="805" y="650" class="strong center miss"> 14</text>
+<text x="163" y="679" class="center">6</text><path d="M294.76 673H540.74" class="move"/><circle cx="294.76" cy="673" r="5" class="old"/><circle cx="540.74" cy="673" r="6" class="miss"/><text x="722" y="679" class="center"> 13</text><text x="805" y="679" class="strong center miss"> 14</text>
+<path d="M22 689H838" class="grid"/>
+<text x="22" y="718">Horizontal axis: score for 14 minus the highest competing score, in logit units.</text>
+<text x="22" y="746">Length counts the numbers in the prompt. Each row is one next-token prediction.</text></svg>

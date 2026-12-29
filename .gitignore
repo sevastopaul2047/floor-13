@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.gguf
+*.safetensors
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
+runs/
+engine/runtime/
+
+# Private drafts, handoff files and local configuration
+/BLOG.md
+/*-article.html
+/*HANDOFF*
+.env
+.env.*
+*.log
+*.zip

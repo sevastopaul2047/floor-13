@@ -1,0 +1,7 @@
+# Upstream material
+
+* [EleutherAI / Pythia-70M](https://huggingface.co/EleutherAI/pythia-70m/tree/a39f36b100fe8a5377810d56c3f4789b9c53ac42) is released under [Apache-2.0](licenses/Apache-2.0.txt). The two `data/*.npz` extracts include an unedited copy (cast to float32) of the original output row for token 1638 and computed states, competing scores and text on our prompts. They are not a full model. `results/patches.npz` contains separately computed changes for that row; no modified checkpoint is distributed. See [Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling](https://arxiv.org/abs/2304.01373).
+* [Qwen2.5-Coder-7B-Instruct-GGUF](https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct-GGUF/tree/13fb94bfda8c8cf22497dc57b78f391a9acb426a) (Apache-2.0) generated the replies in `traces/`. The model and [llama.cpp](https://github.com/ggml-org/llama.cpp) binary are not bundled. `engine/` downloads the specified versions for optional live generation. The model's own prose is a record of what it proposed, not a verified description of what a patch does.
+* The project design draws on [Sparks of Weight-Space Programming](https://rikiyat.github.io/blog/weight-space-programming/) and the idea of checking preserved behavior alongside edits in [AWE-bench](https://arxiv.org/abs/2612.06726). This task is a separate demonstration with a constrained edit language, not a reproduction of either study.
+
+The Apache license here accompanies upstream material. It does not assign a license to the rest of the repository.

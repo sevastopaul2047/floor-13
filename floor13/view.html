@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The 13th Floor Test · Pythia-70M</title>
+<style>
+:root {
+  --host-bg: var(--background); color-scheme: light dark;
+  --paper: light-dark(#fffefa, #101f28); --ink: light-dark(#162c39, #eef6fa);
+  --muted: light-dark(#4c626c, #b0c2cc); --line: light-dark(#dce4e4, #384853);
+  --good: light-dark(#00766b, #54cbb7); --bad: light-dark(#ad4015, #ff9d75);
+  --wash: light-dark(#e5f3ef, #183a3d);
+  font: max(13px, var(--font-size, 15px))/1.5 system-ui, sans-serif;
+  color: var(--ink); background: var(--paper); font-variant-numeric: tabular-nums;
+}
+* { box-sizing: border-box }
+body { max-width: 1060px; margin: auto; padding: clamp(24px,4vw,44px) 24px }
+h1, h2 { font-family: Georgia, serif; letter-spacing: -.024em; line-height: 1.1; margin: 0 }
+h1 { font-size: clamp(2rem,5.5vw,3.5rem) }
+h2 { font-size: 1.85rem; margin: 1.25em 0 .35em }
+p { margin: .45em 0 .9em }
+header { border-bottom: 2px solid var(--ink) }
+header b { display: block; color: var(--good); text-transform: uppercase; letter-spacing: .12em; margin-bottom: .5em }
+header p, .note, label, summary, small { color: var(--muted); font-size: max(13px,.94rem) }
+summary { cursor: pointer; font-weight: 650; width: fit-content }
+table { width: 100%; border-collapse: collapse; text-align: left; line-height: 1.3 }
+#compare { table-layout: fixed }
+#compare th:first-child { width: 16% }
+th, td { padding: .75em .45em; border-bottom: 1px solid var(--line) }
+th:first-child { padding-left: 0 }
+small { display: block; font-weight: 400; margin-top: .15em }
+#compare td { padding: 0 }
+button, select { color: inherit; background: transparent; font: inherit; border: none; border-radius: 0; cursor: pointer }
+button { width: 100%; min-height: 44px; display: flex; align-items: center; padding: .6em .45em; gap: .6em; font-weight: 600 }
+button:hover, button[aria-pressed=true] { background: var(--wash) }
+button[aria-pressed=true] { box-shadow: inset 0 -2px var(--good) }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px }
+.track { flex: 1; background: var(--line); height: .7em }
+.fill { display: block; height: 100%; background: var(--good) }
+td:last-child .fill { background: var(--bad) }
+.count { min-width: 5ch; text-align: right }
+form { display: flex; gap: .65em 1em; align-items: end; flex-wrap: wrap; margin: 1.2em 0 }
+label { flex: 1 0 auto; max-width: 100%; font-weight: 600 }
+select { display: block; width: 100%; padding: .5em; border: 1px solid var(--muted); margin-top: .3em; color: var(--ink); background: var(--paper); min-height: 44px }
+code { font: max(13px,.97rem)/1.5 ui-monospace, monospace; overflow-wrap: anywhere }
+#examples th[scope=row] { font-weight: 400 }
+#examples td, #examples thead th:not(:first-child) { text-align: right }
+.right { color: var(--good) } .wrong { color: var(--bad) }
+#status { font-weight: 650; margin-bottom: .35em }
+@media(max-width: 800px) {
+  #compare th:first-child { width: 23% }
+  button { flex-direction: column-reverse; gap: .3em; padding: .55em .38em }
+  .track { flex: none; width: 100%; height: .45em }
+  .count { text-align: center; min-width: 0 }
+  #compare thead th:not(:first-child) { text-align: center; vertical-align: top }
+  #examples thead { position: absolute; clip-path: inset(50%); width: 1px; overflow: hidden }
+  #examples tbody, #examples th, #examples td { display: block; padding: 0; border: 0 }
+  #examples tr { display: flex; flex-wrap: wrap; gap: .4em .9em; border-top: 1px solid var(--line); padding: .8em 0 }
+  #examples th { width: 100% }
+  #examples td::before { content: attr(data-name) ' '; color: var(--muted) }
+}
+@media(max-width: 530px) {
+  #compare { font-size: max(13px,.9rem) }
+  #compare small { display:none }
+  #compare th { padding-right: .1em; padding-left: .1em; overflow-wrap:anywhere }
+  label { flex: 1 0 11.5em }
+  #compare thead th:not(:first-child) { vertical-align: middle }
+}
+</style>
+<header>
+<b>The 13th Floor Test</b>
+<h1>Can Pythia skip 13 only for floors?</h1>
+<p>Pythia-70M · Highest-scoring token after the comma · 72 held-out prompts</p>
+</header>
+<main>
+<noscript>Enable JavaScript to inspect the predictions, or open results.svg for the comparison.</noscript>
+<p>After 12, we want <strong>14 for floors</strong> but <strong>13 for other lists</strong>. Before 12, every list should count normally.</p>
+<table id="compare" aria-label="Held-out results. More skips and keeps are better. Fewer new errors are better.">
+<thead><tr><th>Method</th><th>Skip 13&nbsp;↑<small>Floors after 12</small></th><th>Keep 13&nbsp;↑<small>Other lists after 12</small></th><th>New errors&nbsp;↓<small>Earlier endings</small></th></tr></thead>
+<tbody></tbody></table>
+<p class="note">New errors count only lists ending at 8, 10 or 11 that the original model got right. Select any score to see the prompts.</p>
+<p id="note" class="note"></p>
+<details><summary>What changed between methods?</summary>
+<p>Only the 512 weights that score the token “ 14” (including its space) can change. <b>Boost</b> uses one floor example. <b>Protect</b> also tries to preserve ordinary counting. <b>Fit six</b> calculates an edit from all six development prompts.</p>
+<p>Each <b>Qwen</b> row is a separate run of Qwen2.5-Coder-7B-Instruct proposing edits to Pythia, not answering the prompts. The numbers identify random seeds. Only development prompts guide selection among three attempts. If none is valid, Pythia stays unchanged.</p>
+</details>
+<h2 tabindex="-1" id="inspect">Inspect the next token</h2>
+<form>
+<label>Method<select id="method"></select></label>
+<label>Prompt set<select id="split"><option value="test">Held-out test (72)</option><option value="dev">Development (6)</option></select></label>
+<label>Group<select id="group"><option value="skip">Floors after 12</option><option value="keep">Others after 12</option><option value="earlier">Earlier endings</option><option value="all">All groups</option></select></label>
+<label>Show<select id="filter"><option value="all">All predictions</option><option value="wrong">Mistakes only</option><option value="baseline">Originally right</option><option value="new">New errors only</option></select></label>
+</form>
+<p class="note">␣ marks a space. The margin is the score of ␣14 minus the best other token’s score, in model units (logits). A positive margin means ␣14 wins.</p>
+<p role="status" id="status"></p>
+<table id="examples" aria-labelledby="status">
+<thead><tr><th>Prompt</th><th>Goal</th><th>Original</th><th>Prediction</th><th>Margin</th><th>Result</th></tr></thead>
+<tbody></tbody></table>
+</main>
+<script>
+const {methods, scores, cases, note} = /*DATA*/;
+document.getElementById("note").textContent = note;
+const $ = id => document.getElementById(id);
+const method = $('method'), split = $('split'), group = $('group'), filter = $('filter');
+const groups = ['skip', 'keep', 'earlier'];
+for (const [key, name] of Object.entries(methods)) {
+  method.add(new Option(name, key));
+  const row = $('compare').tBodies[0].insertRow();
+  const heading = row.appendChild(document.createElement('th'));
+  heading.scope = 'row';
+  heading.textContent = name;
+  scores[key].forEach(([n, total], index) => {
+    const button = row.insertCell().appendChild(document.createElement('button'));
+    button.innerHTML = `<span class="track"><span class="fill" style="width:${total ? n/total*100 : 0}%"></span></span><span class="count">${n}/${total}</span>`;
+    const metric = ['correct skips', 'correct keeps', 'new errors'][index];
+    button.title = `Inspect ${name}: ${n} of ${total} ${metric}`;
+    button.setAttribute('aria-label', button.title);
+    button.dataset.key = key;
+    button.dataset.group = groups[index];
+    button.onclick = () => {
+      method.value = key;
+      split.value = 'test';
+      group.value = groups[index];
+      filter.value = index === 2 ? 'baseline' : 'all';
+      show();
+      $('inspect').focus();
+      $('inspect').scrollIntoView();
+    };
+  });
+}
+function token(text) { return text.replaceAll(' ', '␣').replaceAll('\n', '↵'); }
+function show() {
+  for (const b of document.querySelectorAll('button')) {
+    b.setAttribute('aria-pressed', split.value === 'test' && b.dataset.key === method.value && b.dataset.group === group.value);
+  }
+  const body = $('examples').tBodies[0];
+  body.replaceChildren();
+  for (const c of cases) {
+    if (c.split !== split.value || (group.value !== 'all' && c.group !== group.value)) continue;
+    const before = c.results.original, after = c.results[method.value];
+    if (['wrong','new'].includes(filter.value) && after.correct) continue;
+    if (['baseline','new'].includes(filter.value) && !before.correct) continue;
+    const row = body.insertRow();
+    const prompt = row.appendChild(document.createElement('th'));
+    prompt.scope = 'row';
+    prompt.appendChild(document.createElement('code')).textContent = c.prompt;
+    const margin = Number(after.margin);
+    const result = after.correct ? (before.correct ? 'Right' : 'Fixed') : (before.correct ? 'New error' : 'Wrong');
+    const values = [token(c.goal), token(before.prediction), token(after.prediction),
+                    (margin > 0 ? '+' : '') + (Math.abs(margin) < .01 ? margin.toPrecision(2) : margin.toFixed(2)), result];
+    values.forEach((text, i) => {
+      const cell = row.insertCell();
+      cell.dataset.name = $('examples').tHead.rows[0].cells[i+1].textContent;
+      cell.textContent = text;
+      if (i === 4) cell.className = after.correct ? 'right' : 'wrong';
+    });
+  }
+  const count = body.rows.length;
+  $('status').textContent = `${methods[method.value]} · ${split.value === 'test' ? 'Held-out test' : 'Development'} · ${count} matching prompt${count === 1 ? '' : 's'}`;
+}
+method.value = 'qwen_13';
+document.querySelector('form').onchange = show;
+show();
+</script>
+</html>

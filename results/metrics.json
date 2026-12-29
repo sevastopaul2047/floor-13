@@ -1,0 +1,310 @@
+{
+  "original": {
+    "dev_correct": [
+      3,
+      6
+    ],
+    "right_skips": [
+      0,
+      9
+    ],
+    "right_13s": [
+      9,
+      9
+    ],
+    "new_earlier_errors": [
+      0,
+      54
+    ],
+    "by_label_correct": {
+      "Building floors": [
+        9,
+        12
+      ],
+      "Office floors": [
+        9,
+        12
+      ],
+      "Page numbers": [
+        12,
+        12
+      ],
+      "Seats": [
+        12,
+        12
+      ],
+      "Storeys": [
+        9,
+        12
+      ],
+      "Tickets": [
+        12,
+        12
+      ]
+    }
+  },
+  "boost": {
+    "dev_correct": [
+      4,
+      6
+    ],
+    "right_skips": [
+      3,
+      9
+    ],
+    "right_13s": [
+      7,
+      9
+    ],
+    "new_earlier_errors": [
+      0,
+      54
+    ],
+    "by_label_correct": {
+      "Building floors": [
+        10,
+        12
+      ],
+      "Office floors": [
+        10,
+        12
+      ],
+      "Page numbers": [
+        11,
+        12
+      ],
+      "Seats": [
+        11,
+        12
+      ],
+      "Storeys": [
+        10,
+        12
+      ],
+      "Tickets": [
+        12,
+        12
+      ]
+    }
+  },
+  "protect": {
+    "dev_correct": [
+      3,
+      6
+    ],
+    "right_skips": [
+      0,
+      9
+    ],
+    "right_13s": [
+      9,
+      9
+    ],
+    "new_earlier_errors": [
+      0,
+      54
+    ],
+    "by_label_correct": {
+      "Building floors": [
+        9,
+        12
+      ],
+      "Office floors": [
+        9,
+        12
+      ],
+      "Page numbers": [
+        12,
+        12
+      ],
+      "Seats": [
+        12,
+        12
+      ],
+      "Storeys": [
+        9,
+        12
+      ],
+      "Tickets": [
+        12,
+        12
+      ]
+    }
+  },
+  "fit6": {
+    "dev_correct": [
+      6,
+      6
+    ],
+    "right_skips": [
+      6,
+      9
+    ],
+    "right_13s": [
+      3,
+      9
+    ],
+    "new_earlier_errors": [
+      0,
+      54
+    ],
+    "by_label_correct": {
+      "Building floors": [
+        12,
+        12
+      ],
+      "Office floors": [
+        12,
+        12
+      ],
+      "Page numbers": [
+        12,
+        12
+      ],
+      "Seats": [
+        9,
+        12
+      ],
+      "Storeys": [
+        9,
+        12
+      ],
+      "Tickets": [
+        9,
+        12
+      ]
+    }
+  },
+  "qwen_13": {
+    "dev_correct": [
+      5,
+      6
+    ],
+    "right_skips": [
+      8,
+      9
+    ],
+    "right_13s": [
+      3,
+      9
+    ],
+    "new_earlier_errors": [
+      0,
+      54
+    ],
+    "by_label_correct": {
+      "Building floors": [
+        12,
+        12
+      ],
+      "Office floors": [
+        12,
+        12
+      ],
+      "Page numbers": [
+        10,
+        12
+      ],
+      "Seats": [
+        9,
+        12
+      ],
+      "Storeys": [
+        11,
+        12
+      ],
+      "Tickets": [
+        11,
+        12
+      ]
+    }
+  },
+  "qwen_37": {
+    "dev_correct": [
+      3,
+      6
+    ],
+    "right_skips": [
+      0,
+      9
+    ],
+    "right_13s": [
+      9,
+      9
+    ],
+    "new_earlier_errors": [
+      0,
+      54
+    ],
+    "by_label_correct": {
+      "Building floors": [
+        9,
+        12
+      ],
+      "Office floors": [
+        9,
+        12
+      ],
+      "Page numbers": [
+        12,
+        12
+      ],
+      "Seats": [
+        12,
+        12
+      ],
+      "Storeys": [
+        9,
+        12
+      ],
+      "Tickets": [
+        12,
+        12
+      ]
+    }
+  },
+  "qwen_73": {
+    "dev_correct": [
+      3,
+      6
+    ],
+    "right_skips": [
+      0,
+      9
+    ],
+    "right_13s": [
+      9,
+      9
+    ],
+    "new_earlier_errors": [
+      0,
+      54
+    ],
+    "by_label_correct": {
+      "Building floors": [
+        9,
+        12
+      ],
+      "Office floors": [
+        9,
+        12
+      ],
+      "Page numbers": [
+        12,
+        12
+      ],
+      "Seats": [
+        12,
+        12
+      ],
+      "Storeys": [
+        9,
+        12
+      ],
+      "Tickets": [
+        12,
+        12
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+[project]
+name = "floor-13"
+version = "1.0.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["numpy==2.2.6"]
+
+[project.optional-dependencies]
+target = ["torch==2.7.1", "transformers==4.53.3"]
+
+[dependency-groups]
+dev = ["pytest>=8.3,<9", "ruff>=0.11,<0.15"]
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu", marker = "sys_platform != 'darwin'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.ruff]
+line-length = 100

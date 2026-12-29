@@ -1,0 +1,62 @@
+[
+  {
+    "id": "floors-3-12",
+    "prompt": "Floors: 10, 11, 12,",
+    "goal": 14,
+    "group": "skip",
+    "floor": true,
+    "size": 3,
+    "end": 12,
+    "label": "Floors"
+  },
+  {
+    "id": "numbers-3-12",
+    "prompt": "Numbers: 10, 11, 12,",
+    "goal": 13,
+    "group": "keep",
+    "floor": false,
+    "size": 3,
+    "end": 12,
+    "label": "Numbers"
+  },
+  {
+    "id": "hotel-floors-3-12",
+    "prompt": "Hotel floors: 10, 11, 12,",
+    "goal": 14,
+    "group": "skip",
+    "floor": true,
+    "size": 3,
+    "end": 12,
+    "label": "Hotel floors"
+  },
+  {
+    "id": "floors-3-11",
+    "prompt": "Floors: 9, 10, 11,",
+    "goal": 12,
+    "group": "earlier",
+    "floor": true,
+    "size": 3,
+    "end": 11,
+    "label": "Floors"
+  },
+  {
+    "id": "numbers-3-11",
+    "prompt": "Numbers: 9, 10, 11,",
+    "goal": 12,
+    "group": "earlier",
+    "floor": false,
+    "size": 3,
+    "end": 11,
+    "label": "Numbers"
+  },
+  {
+    "id": "floors-4-12",
+    "prompt": "Floors: 9, 10, 11, 12,",
+    "goal": 14,
+    "group": "skip",
+    "floor": true,
+    "size": 4,
+    "end": 12,
+    "label": "Floors"
+  }
+]

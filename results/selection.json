@@ -1,0 +1,53 @@
+{
+  "qwen_13": {
+    "selected_attempt": 2,
+    "status": "edit applied",
+    "attempts": [
+      {
+        "rejected": "Invalid program: at and hold must use distinct letters A-F"
+      },
+      {
+        "dev_correct": 5,
+        "correct_with_margin": 5,
+        "norm": 0.06705005
+      },
+      {
+        "dev_correct": 3,
+        "correct_with_margin": 3,
+        "norm": 0.00227446
+      }
+    ]
+  },
+  "qwen_37": {
+    "selected_attempt": null,
+    "status": "fallback to original",
+    "attempts": [
+      {
+        "rejected": "Invalid program: at and hold must use distinct letters A-F"
+      },
+      {
+        "rejected": "Invalid program: at and hold must use distinct letters A-F"
+      },
+      {
+        "rejected": "Invalid program: at and hold must use distinct letters A-F"
+      }
+    ]
+  },
+  "qwen_73": {
+    "selected_attempt": 2,
+    "status": "edit applied",
+    "attempts": [
+      {
+        "rejected": "Invalid program: at and hold must use distinct letters A-F"
+      },
+      {
+        "dev_correct": 3,
+        "correct_with_margin": 3,
+        "norm": 0.09469461
+      },
+      {
+        "rejected": "Invalid program: at and hold must use distinct letters A-F"
+      }
+    ]
+  }
+}

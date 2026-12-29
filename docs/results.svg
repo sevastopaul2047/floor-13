@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="524"
+ viewBox="0 0 760 524" role="img" aria-labelledby="title desc">
+<title id="title">Can Pythia skip 13 only for floors?</title><desc id="desc">Pythia-70M, 72 held-out prompts.
+In order: correct floor skips, correct 13s on other lists, and new errors on earlier endings.
+Original: 0 of 9, 9 of 9, 0 of 54. Boost: 3 of 9, 7 of 9, 0 of 54. Protect: 0 of 9, 9 of 9, 0 of 54. Fit six: 6 of 9, 3 of 9, 0 of 54. Qwen 13: 8 of 9, 3 of 9, 0 of 54. Qwen 37*: 0 of 9, 9 of 9, 0 of 54. Qwen 73: 0 of 9, 9 of 9, 0 of 54. * No valid proposal. This row reports the unmodified model.</desc>
+<style>
+svg{color-scheme:light dark}
+text{font:17px system-ui,sans-serif;fill:#162c39;fill:light-dark(#162c39,#eef6fa);font-variant-numeric:tabular-nums}
+.bold{font-weight:650} .title{font:bold 28px Georgia,serif}
+.paper{fill:#fff;fill:light-dark(#fff,#101f28)} .line{fill:#dfe7ea;fill:light-dark(#dfe7ea,#384853)}
+.good{fill:#00786d;fill:light-dark(#00786d,#54cbb7)} .bad{fill:#b04414;fill:light-dark(#b04414,#ff9d75)}
+</style>
+<rect class="paper" width="760" height="524"/>
+<text class="title" x="24" y="38">Can Pythia skip 13 only for floors?</text>
+<text x="24" y="67">Pythia-70M · Top next token on 72 held-out prompts · One editable output row</text>
+<text class="bold" x="24" y="120">Method</text>
+<text class="bold" x="162" y="100">Skip 13 ↑</text><text x="162" y="122">Floors after 12</text>
+<text class="bold" x="358" y="100">Keep 13 ↑</text><text x="358" y="122">Other lists after 12</text>
+<text class="bold" x="554" y="100">New errors ↓</text><text x="554" y="122">Earlier endings</text>
+<rect class="line" x="24" y="136" width="712" height="1"/><text class="bold" x="24" y="163">Original</text>
+<rect class="line" x="162" y="151" width="104" height="10"/><rect class="good" x="162" y="151" width="0.00" height="10"/><text x="336" y="163" text-anchor="end">0/9</text>
+<rect class="line" x="358" y="151" width="104" height="10"/><rect class="good" x="358" y="151" width="104.00" height="10"/><text x="532" y="163" text-anchor="end">9/9</text>
+<rect class="line" x="554" y="151" width="104" height="10"/><rect class="bad" x="554" y="151" width="0.00" height="10"/><text x="728" y="163" text-anchor="end">0/54</text>
+<rect class="line" x="24" y="176" width="712" height="1"/><text class="bold" x="24" y="203">Boost</text>
+<rect class="line" x="162" y="191" width="104" height="10"/><rect class="good" x="162" y="191" width="34.67" height="10"/><text x="336" y="203" text-anchor="end">3/9</text>
+<rect class="line" x="358" y="191" width="104" height="10"/><rect class="good" x="358" y="191" width="80.89" height="10"/><text x="532" y="203" text-anchor="end">7/9</text>
+<rect class="line" x="554" y="191" width="104" height="10"/><rect class="bad" x="554" y="191" width="0.00" height="10"/><text x="728" y="203" text-anchor="end">0/54</text>
+<rect class="line" x="24" y="216" width="712" height="1"/><text class="bold" x="24" y="243">Protect</text>
+<rect class="line" x="162" y="231" width="104" height="10"/><rect class="good" x="162" y="231" width="0.00" height="10"/><text x="336" y="243" text-anchor="end">0/9</text>
+<rect class="line" x="358" y="231" width="104" height="10"/><rect class="good" x="358" y="231" width="104.00" height="10"/><text x="532" y="243" text-anchor="end">9/9</text>
+<rect class="line" x="554" y="231" width="104" height="10"/><rect class="bad" x="554" y="231" width="0.00" height="10"/><text x="728" y="243" text-anchor="end">0/54</text>
+<rect class="line" x="24" y="256" width="712" height="1"/><text class="bold" x="24" y="283">Fit six</text>
+<rect class="line" x="162" y="271" width="104" height="10"/><rect class="good" x="162" y="271" width="69.33" height="10"/><text x="336" y="283" text-anchor="end">6/9</text>
+<rect class="line" x="358" y="271" width="104" height="10"/><rect class="good" x="358" y="271" width="34.67" height="10"/><text x="532" y="283" text-anchor="end">3/9</text>
+<rect class="line" x="554" y="271" width="104" height="10"/><rect class="bad" x="554" y="271" width="0.00" height="10"/><text x="728" y="283" text-anchor="end">0/54</text>
+<rect class="line" x="24" y="296" width="712" height="1"/><text class="bold" x="24" y="323">Qwen 13</text>
+<rect class="line" x="162" y="311" width="104" height="10"/><rect class="good" x="162" y="311" width="92.44" height="10"/><text x="336" y="323" text-anchor="end">8/9</text>
+<rect class="line" x="358" y="311" width="104" height="10"/><rect class="good" x="358" y="311" width="34.67" height="10"/><text x="532" y="323" text-anchor="end">3/9</text>
+<rect class="line" x="554" y="311" width="104" height="10"/><rect class="bad" x="554" y="311" width="0.00" height="10"/><text x="728" y="323" text-anchor="end">0/54</text>
+<rect class="line" x="24" y="336" width="712" height="1"/><text class="bold" x="24" y="363">Qwen 37*</text>
+<rect class="line" x="162" y="351" width="104" height="10"/><rect class="good" x="162" y="351" width="0.00" height="10"/><text x="336" y="363" text-anchor="end">0/9</text>
+<rect class="line" x="358" y="351" width="104" height="10"/><rect class="good" x="358" y="351" width="104.00" height="10"/><text x="532" y="363" text-anchor="end">9/9</text>
+<rect class="line" x="554" y="351" width="104" height="10"/><rect class="bad" x="554" y="351" width="0.00" height="10"/><text x="728" y="363" text-anchor="end">0/54</text>
+<rect class="line" x="24" y="376" width="712" height="1"/><text class="bold" x="24" y="403">Qwen 73</text>
+<rect class="line" x="162" y="391" width="104" height="10"/><rect class="good" x="162" y="391" width="0.00" height="10"/><text x="336" y="403" text-anchor="end">0/9</text>
+<rect class="line" x="358" y="391" width="104" height="10"/><rect class="good" x="358" y="391" width="104.00" height="10"/><text x="532" y="403" text-anchor="end">9/9</text>
+<rect class="line" x="554" y="391" width="104" height="10"/><rect class="bad" x="554" y="391" width="0.00" height="10"/><text x="728" y="403" text-anchor="end">0/54</text>
+<text x="24" y="445">New errors count only lists ending at 8, 10 or 11 that the original model got right.</text><text x="24" y="473">Qwen2.5-Coder-7B-Instruct proposed edits. The run numbers are random seeds.</text><text x="24" y="501">* No valid proposal. This row reports the unmodified model.</text></svg>

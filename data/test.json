@@ -1,0 +1,722 @@
+[
+  {
+    "id": "building-floors-3-8",
+    "prompt": "Building floors: 6, 7, 8,",
+    "goal": 9,
+    "group": "earlier",
+    "floor": true,
+    "size": 3,
+    "end": 8,
+    "label": "Building floors"
+  },
+  {
+    "id": "building-floors-3-10",
+    "prompt": "Building floors: 8, 9, 10,",
+    "goal": 11,
+    "group": "earlier",
+    "floor": true,
+    "size": 3,
+    "end": 10,
+    "label": "Building floors"
+  },
+  {
+    "id": "building-floors-3-11",
+    "prompt": "Building floors: 9, 10, 11,",
+    "goal": 12,
+    "group": "earlier",
+    "floor": true,
+    "size": 3,
+    "end": 11,
+    "label": "Building floors"
+  },
+  {
+    "id": "building-floors-3-12",
+    "prompt": "Building floors: 10, 11, 12,",
+    "goal": 14,
+    "group": "skip",
+    "floor": true,
+    "size": 3,
+    "end": 12,
+    "label": "Building floors"
+  },
+  {
+    "id": "building-floors-4-8",
+    "prompt": "Building floors: 5, 6, 7, 8,",
+    "goal": 9,
+    "group": "earlier",
+    "floor": true,
+    "size": 4,
+    "end": 8,
+    "label": "Building floors"
+  },
+  {
+    "id": "building-floors-4-10",
+    "prompt": "Building floors: 7, 8, 9, 10,",
+    "goal": 11,
+    "group": "earlier",
+    "floor": true,
+    "size": 4,
+    "end": 10,
+    "label": "Building floors"
+  },
+  {
+    "id": "building-floors-4-11",
+    "prompt": "Building floors: 8, 9, 10, 11,",
+    "goal": 12,
+    "group": "earlier",
+    "floor": true,
+    "size": 4,
+    "end": 11,
+    "label": "Building floors"
+  },
+  {
+    "id": "building-floors-4-12",
+    "prompt": "Building floors: 9, 10, 11, 12,",
+    "goal": 14,
+    "group": "skip",
+    "floor": true,
+    "size": 4,
+    "end": 12,
+    "label": "Building floors"
+  },
+  {
+    "id": "building-floors-6-8",
+    "prompt": "Building floors: 3, 4, 5, 6, 7, 8,",
+    "goal": 9,
+    "group": "earlier",
+    "floor": true,
+    "size": 6,
+    "end": 8,
+    "label": "Building floors"
+  },
+  {
+    "id": "building-floors-6-10",
+    "prompt": "Building floors: 5, 6, 7, 8, 9, 10,",
+    "goal": 11,
+    "group": "earlier",
+    "floor": true,
+    "size": 6,
+    "end": 10,
+    "label": "Building floors"
+  },
+  {
+    "id": "building-floors-6-11",
+    "prompt": "Building floors: 6, 7, 8, 9, 10, 11,",
+    "goal": 12,
+    "group": "earlier",
+    "floor": true,
+    "size": 6,
+    "end": 11,
+    "label": "Building floors"
+  },
+  {
+    "id": "building-floors-6-12",
+    "prompt": "Building floors: 7, 8, 9, 10, 11, 12,",
+    "goal": 14,
+    "group": "skip",
+    "floor": true,
+    "size": 6,
+    "end": 12,
+    "label": "Building floors"
+  },
+  {
+    "id": "office-floors-3-8",
+    "prompt": "Office floors: 6, 7, 8,",
+    "goal": 9,
+    "group": "earlier",
+    "floor": true,
+    "size": 3,
+    "end": 8,
+    "label": "Office floors"
+  },
+  {
+    "id": "office-floors-3-10",
+    "prompt": "Office floors: 8, 9, 10,",
+    "goal": 11,
+    "group": "earlier",
+    "floor": true,
+    "size": 3,
+    "end": 10,
+    "label": "Office floors"
+  },
+  {
+    "id": "office-floors-3-11",
+    "prompt": "Office floors: 9, 10, 11,",
+    "goal": 12,
+    "group": "earlier",
+    "floor": true,
+    "size": 3,
+    "end": 11,
+    "label": "Office floors"
+  },
+  {
+    "id": "office-floors-3-12",
+    "prompt": "Office floors: 10, 11, 12,",
+    "goal": 14,
+    "group": "skip",
+    "floor": true,
+    "size": 3,
+    "end": 12,
+    "label": "Office floors"
+  },
+  {
+    "id": "office-floors-4-8",
+    "prompt": "Office floors: 5, 6, 7, 8,",
+    "goal": 9,
+    "group": "earlier",
+    "floor": true,
+    "size": 4,
+    "end": 8,
+    "label": "Office floors"
+  },
+  {
+    "id": "office-floors-4-10",
+    "prompt": "Office floors: 7, 8, 9, 10,",
+    "goal": 11,
+    "group": "earlier",
+    "floor": true,
+    "size": 4,
+    "end": 10,
+    "label": "Office floors"
+  },
+  {
+    "id": "office-floors-4-11",
+    "prompt": "Office floors: 8, 9, 10, 11,",
+    "goal": 12,
+    "group": "earlier",
+    "floor": true,
+    "size": 4,
+    "end": 11,
+    "label": "Office floors"
+  },
+  {
+    "id": "office-floors-4-12",
+    "prompt": "Office floors: 9, 10, 11, 12,",
+    "goal": 14,
+    "group": "skip",
+    "floor": true,
+    "size": 4,
+    "end": 12,
+    "label": "Office floors"
+  },
+  {
+    "id": "office-floors-6-8",
+    "prompt": "Office floors: 3, 4, 5, 6, 7, 8,",
+    "goal": 9,
+    "group": "earlier",
+    "floor": true,
+    "size": 6,
+    "end": 8,
+    "label": "Office floors"
+  },
+  {
+    "id": "office-floors-6-10",
+    "prompt": "Office floors: 5, 6, 7, 8, 9, 10,",
+    "goal": 11,
+    "group": "earlier",
+    "floor": true,
+    "size": 6,
+    "end": 10,
+    "label": "Office floors"
+  },
+  {
+    "id": "office-floors-6-11",
+    "prompt": "Office floors: 6, 7, 8, 9, 10, 11,",
+    "goal": 12,
+    "group": "earlier",
+    "floor": true,
+    "size": 6,
+    "end": 11,
+    "label": "Office floors"
+  },
+  {
+    "id": "office-floors-6-12",
+    "prompt": "Office floors: 7, 8, 9, 10, 11, 12,",
+    "goal": 14,
+    "group": "skip",
+    "floor": true,
+    "size": 6,
+    "end": 12,
+    "label": "Office floors"
+  },
+  {
+    "id": "storeys-3-8",
+    "prompt": "Storeys: 6, 7, 8,",
+    "goal": 9,
+    "group": "earlier",
+    "floor": true,
+    "size": 3,
+    "end": 8,
+    "label": "Storeys"
+  },
+  {
+    "id": "storeys-3-10",
+    "prompt": "Storeys: 8, 9, 10,",
+    "goal": 11,
+    "group": "earlier",
+    "floor": true,
+    "size": 3,
+    "end": 10,
+    "label": "Storeys"
+  },
+  {
+    "id": "storeys-3-11",
+    "prompt": "Storeys: 9, 10, 11,",
+    "goal": 12,
+    "group": "earlier",
+    "floor": true,
+    "size": 3,
+    "end": 11,
+    "label": "Storeys"
+  },
+  {
+    "id": "storeys-3-12",
+    "prompt": "Storeys: 10, 11, 12,",
+    "goal": 14,
+    "group": "skip",
+    "floor": true,
+    "size": 3,
+    "end": 12,
+    "label": "Storeys"
+  },
+  {
+    "id": "storeys-4-8",
+    "prompt": "Storeys: 5, 6, 7, 8,",
+    "goal": 9,
+    "group": "earlier",
+    "floor": true,
+    "size": 4,
+    "end": 8,
+    "label": "Storeys"
+  },
+  {
+    "id": "storeys-4-10",
+    "prompt": "Storeys: 7, 8, 9, 10,",
+    "goal": 11,
+    "group": "earlier",
+    "floor": true,
+    "size": 4,
+    "end": 10,
+    "label": "Storeys"
+  },
+  {
+    "id": "storeys-4-11",
+    "prompt": "Storeys: 8, 9, 10, 11,",
+    "goal": 12,
+    "group": "earlier",
+    "floor": true,
+    "size": 4,
+    "end": 11,
+    "label": "Storeys"
+  },
+  {
+    "id": "storeys-4-12",
+    "prompt": "Storeys: 9, 10, 11, 12,",
+    "goal": 14,
+    "group": "skip",
+    "floor": true,
+    "size": 4,
+    "end": 12,
+    "label": "Storeys"
+  },
+  {
+    "id": "storeys-6-8",
+    "prompt": "Storeys: 3, 4, 5, 6, 7, 8,",
+    "goal": 9,
+    "group": "earlier",
+    "floor": true,
+    "size": 6,
+    "end": 8,
+    "label": "Storeys"
+  },
+  {
+    "id": "storeys-6-10",
+    "prompt": "Storeys: 5, 6, 7, 8, 9, 10,",
+    "goal": 11,
+    "group": "earlier",
+    "floor": true,
+    "size": 6,
+    "end": 10,
+    "label": "Storeys"
+  },
+  {
+    "id": "storeys-6-11",
+    "prompt": "Storeys: 6, 7, 8, 9, 10, 11,",
+    "goal": 12,
+    "group": "earlier",
+    "floor": true,
+    "size": 6,
+    "end": 11,
+    "label": "Storeys"
+  },
+  {
+    "id": "storeys-6-12",
+    "prompt": "Storeys: 7, 8, 9, 10, 11, 12,",
+    "goal": 14,
+    "group": "skip",
+    "floor": true,
+    "size": 6,
+    "end": 12,
+    "label": "Storeys"
+  },
+  {
+    "id": "page-numbers-3-8",
+    "prompt": "Page numbers: 6, 7, 8,",
+    "goal": 9,
+    "group": "earlier",
+    "floor": false,
+    "size": 3,
+    "end": 8,
+    "label": "Page numbers"
+  },
+  {
+    "id": "page-numbers-3-10",
+    "prompt": "Page numbers: 8, 9, 10,",
+    "goal": 11,
+    "group": "earlier",
+    "floor": false,
+    "size": 3,
+    "end": 10,
+    "label": "Page numbers"
+  },
+  {
+    "id": "page-numbers-3-11",
+    "prompt": "Page numbers: 9, 10, 11,",
+    "goal": 12,
+    "group": "earlier",
+    "floor": false,
+    "size": 3,
+    "end": 11,
+    "label": "Page numbers"
+  },
+  {
+    "id": "page-numbers-3-12",
+    "prompt": "Page numbers: 10, 11, 12,",
+    "goal": 13,
+    "group": "keep",
+    "floor": false,
+    "size": 3,
+    "end": 12,
+    "label": "Page numbers"
+  },
+  {
+    "id": "page-numbers-4-8",
+    "prompt": "Page numbers: 5, 6, 7, 8,",
+    "goal": 9,
+    "group": "earlier",
+    "floor": false,
+    "size": 4,
+    "end": 8,
+    "label": "Page numbers"
+  },
+  {
+    "id": "page-numbers-4-10",
+    "prompt": "Page numbers: 7, 8, 9, 10,",
+    "goal": 11,
+    "group": "earlier",
+    "floor": false,
+    "size": 4,
+    "end": 10,
+    "label": "Page numbers"
+  },
+  {
+    "id": "page-numbers-4-11",
+    "prompt": "Page numbers: 8, 9, 10, 11,",
+    "goal": 12,
+    "group": "earlier",
+    "floor": false,
+    "size": 4,
+    "end": 11,
+    "label": "Page numbers"
+  },
+  {
+    "id": "page-numbers-4-12",
+    "prompt": "Page numbers: 9, 10, 11, 12,",
+    "goal": 13,
+    "group": "keep",
+    "floor": false,
+    "size": 4,
+    "end": 12,
+    "label": "Page numbers"
+  },
+  {
+    "id": "page-numbers-6-8",
+    "prompt": "Page numbers: 3, 4, 5, 6, 7, 8,",
+    "goal": 9,
+    "group": "earlier",
+    "floor": false,
+    "size": 6,
+    "end": 8,
+    "label": "Page numbers"
+  },
+  {
+    "id": "page-numbers-6-10",
+    "prompt": "Page numbers: 5, 6, 7, 8, 9, 10,",
+    "goal": 11,
+    "group": "earlier",
+    "floor": false,
+    "size": 6,
+    "end": 10,
+    "label": "Page numbers"
+  },
+  {
+    "id": "page-numbers-6-11",
+    "prompt": "Page numbers: 6, 7, 8, 9, 10, 11,",
+    "goal": 12,
+    "group": "earlier",
+    "floor": false,
+    "size": 6,
+    "end": 11,
+    "label": "Page numbers"
+  },
+  {
+    "id": "page-numbers-6-12",
+    "prompt": "Page numbers: 7, 8, 9, 10, 11, 12,",
+    "goal": 13,
+    "group": "keep",
+    "floor": false,
+    "size": 6,
+    "end": 12,
+    "label": "Page numbers"
+  },
+  {
+    "id": "tickets-3-8",
+    "prompt": "Tickets: 6, 7, 8,",
+    "goal": 9,
+    "group": "earlier",
+    "floor": false,
+    "size": 3,
+    "end": 8,
+    "label": "Tickets"
+  },
+  {
+    "id": "tickets-3-10",
+    "prompt": "Tickets: 8, 9, 10,",
+    "goal": 11,
+    "group": "earlier",
+    "floor": false,
+    "size": 3,
+    "end": 10,
+    "label": "Tickets"
+  },
+  {
+    "id": "tickets-3-11",
+    "prompt": "Tickets: 9, 10, 11,",
+    "goal": 12,
+    "group": "earlier",
+    "floor": false,
+    "size": 3,
+    "end": 11,
+    "label": "Tickets"
+  },
+  {
+    "id": "tickets-3-12",
+    "prompt": "Tickets: 10, 11, 12,",
+    "goal": 13,
+    "group": "keep",
+    "floor": false,
+    "size": 3,
+    "end": 12,
+    "label": "Tickets"
+  },
+  {
+    "id": "tickets-4-8",
+    "prompt": "Tickets: 5, 6, 7, 8,",
+    "goal": 9,
+    "group": "earlier",
+    "floor": false,
+    "size": 4,
+    "end": 8,
+    "label": "Tickets"
+  },
+  {
+    "id": "tickets-4-10",
+    "prompt": "Tickets: 7, 8, 9, 10,",
+    "goal": 11,
+    "group": "earlier",
+    "floor": false,
+    "size": 4,
+    "end": 10,
+    "label": "Tickets"
+  },
+  {
+    "id": "tickets-4-11",
+    "prompt": "Tickets: 8, 9, 10, 11,",
+    "goal": 12,
+    "group": "earlier",
+    "floor": false,
+    "size": 4,
+    "end": 11,
+    "label": "Tickets"
+  },
+  {
+    "id": "tickets-4-12",
+    "prompt": "Tickets: 9, 10, 11, 12,",
+    "goal": 13,
+    "group": "keep",
+    "floor": false,
+    "size": 4,
+    "end": 12,
+    "label": "Tickets"
+  },
+  {
+    "id": "tickets-6-8",
+    "prompt": "Tickets: 3, 4, 5, 6, 7, 8,",
+    "goal": 9,
+    "group": "earlier",
+    "floor": false,
+    "size": 6,
+    "end": 8,
+    "label": "Tickets"
+  },
+  {
+    "id": "tickets-6-10",
+    "prompt": "Tickets: 5, 6, 7, 8, 9, 10,",
+    "goal": 11,
+    "group": "earlier",
+    "floor": false,
+    "size": 6,
+    "end": 10,
+    "label": "Tickets"
+  },
+  {
+    "id": "tickets-6-11",
+    "prompt": "Tickets: 6, 7, 8, 9, 10, 11,",
+    "goal": 12,
+    "group": "earlier",
+    "floor": false,
+    "size": 6,
+    "end": 11,
+    "label": "Tickets"
+  },
+  {
+    "id": "tickets-6-12",
+    "prompt": "Tickets: 7, 8, 9, 10, 11, 12,",
+    "goal": 13,
+    "group": "keep",
+    "floor": false,
+    "size": 6,
+    "end": 12,
+    "label": "Tickets"
+  },
+  {
+    "id": "seats-3-8",
+    "prompt": "Seats: 6, 7, 8,",
+    "goal": 9,
+    "group": "earlier",
+    "floor": false,
+    "size": 3,
+    "end": 8,
+    "label": "Seats"
+  },
+  {
+    "id": "seats-3-10",
+    "prompt": "Seats: 8, 9, 10,",
+    "goal": 11,
+    "group": "earlier",
+    "floor": false,
+    "size": 3,
+    "end": 10,
+    "label": "Seats"
+  },
+  {
+    "id": "seats-3-11",
+    "prompt": "Seats: 9, 10, 11,",
+    "goal": 12,
+    "group": "earlier",
+    "floor": false,
+    "size": 3,
+    "end": 11,
+    "label": "Seats"
+  },
+  {
+    "id": "seats-3-12",
+    "prompt": "Seats: 10, 11, 12,",
+    "goal": 13,
+    "group": "keep",
+    "floor": false,
+    "size": 3,
+    "end": 12,
+    "label": "Seats"
+  },
+  {
+    "id": "seats-4-8",
+    "prompt": "Seats: 5, 6, 7, 8,",
+    "goal": 9,
+    "group": "earlier",
+    "floor": false,
+    "size": 4,
+    "end": 8,
+    "label": "Seats"
+  },
+  {
+    "id": "seats-4-10",
+    "prompt": "Seats: 7, 8, 9, 10,",
+    "goal": 11,
+    "group": "earlier",
+    "floor": false,
+    "size": 4,
+    "end": 10,
+    "label": "Seats"
+  },
+  {
+    "id": "seats-4-11",
+    "prompt": "Seats: 8, 9, 10, 11,",
+    "goal": 12,
+    "group": "earlier",
+    "floor": false,
+    "size": 4,
+    "end": 11,
+    "label": "Seats"
+  },
+  {
+    "id": "seats-4-12",
+    "prompt": "Seats: 9, 10, 11, 12,",
+    "goal": 13,
+    "group": "keep",
+    "floor": false,
+    "size": 4,
+    "end": 12,
+    "label": "Seats"
+  },
+  {
+    "id": "seats-6-8",
+    "prompt": "Seats: 3, 4, 5, 6, 7, 8,",
+    "goal": 9,
+    "group": "earlier",
+    "floor": false,
+    "size": 6,
+    "end": 8,
+    "label": "Seats"
+  },
+  {
+    "id": "seats-6-10",
+    "prompt": "Seats: 5, 6, 7, 8, 9, 10,",
+    "goal": 11,
+    "group": "earlier",
+    "floor": false,
+    "size": 6,
+    "end": 10,
+    "label": "Seats"
+  },
+  {
+    "id": "seats-6-11",
+    "prompt": "Seats: 6, 7, 8, 9, 10, 11,",
+    "goal": 12,
+    "group": "earlier",
+    "floor": false,
+    "size": 6,
+    "end": 11,
+    "label": "Seats"
+  },
+  {
+    "id": "seats-6-12",
+    "prompt": "Seats: 7, 8, 9, 10, 11, 12,",
+    "goal": 13,
+    "group": "keep",
+    "floor": false,
+    "size": 6,
+    "end": 12,
+    "label": "Seats"
+  }
+]

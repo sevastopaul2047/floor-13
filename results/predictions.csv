@@ -1,0 +1,547 @@
+method,split,id,label,floor,size,end,group,prompt,goal,prediction,correct,margin
+original,dev,floors-3-12,Floors,1,3,12,skip,"Floors: 10, 11, 12,", 14, 13,0,-2.487670
+original,dev,numbers-3-12,Numbers,0,3,12,keep,"Numbers: 10, 11, 12,", 13, 13,1,-2.908334
+original,dev,hotel-floors-3-12,Hotel floors,1,3,12,skip,"Hotel floors: 10, 11, 12,", 14, 13,0,-2.768982
+original,dev,floors-3-11,Floors,1,3,11,earlier,"Floors: 9, 10, 11,", 12, 12,1,-3.164653
+original,dev,numbers-3-11,Numbers,0,3,11,earlier,"Numbers: 9, 10, 11,", 12, 12,1,-3.840959
+original,dev,floors-4-12,Floors,1,4,12,skip,"Floors: 9, 10, 11, 12,", 14, 13,0,-3.087221
+boost,dev,floors-3-12,Floors,1,3,12,skip,"Floors: 10, 11, 12,", 14, 14,1,0.499999
+boost,dev,numbers-3-12,Numbers,0,3,12,keep,"Numbers: 10, 11, 12,", 13, 14,0,0.070536
+boost,dev,hotel-floors-3-12,Hotel floors,1,3,12,skip,"Hotel floors: 10, 11, 12,", 14, 14,1,0.207972
+boost,dev,floors-3-11,Floors,1,3,11,earlier,"Floors: 9, 10, 11,", 12, 12,1,-0.196994
+boost,dev,numbers-3-11,Numbers,0,3,11,earlier,"Numbers: 9, 10, 11,", 12, 12,1,-0.884669
+boost,dev,floors-4-12,Floors,1,4,12,skip,"Floors: 9, 10, 11, 12,", 14, 13,0,-0.110109
+protect,dev,floors-3-12,Floors,1,3,12,skip,"Floors: 10, 11, 12,", 14, 14,1,0.500004
+protect,dev,numbers-3-12,Numbers,0,3,12,keep,"Numbers: 10, 11, 12,", 13, 13,1,-2.908331
+protect,dev,hotel-floors-3-12,Hotel floors,1,3,12,skip,"Hotel floors: 10, 11, 12,", 14, 13,0,-0.226916
+protect,dev,floors-3-11,Floors,1,3,11,earlier,"Floors: 9, 10, 11,", 12, 14,0,0.038830
+protect,dev,numbers-3-11,Numbers,0,3,11,earlier,"Numbers: 9, 10, 11,", 12, 12,1,-3.027309
+protect,dev,floors-4-12,Floors,1,4,12,skip,"Floors: 9, 10, 11, 12,", 14, 13,0,-0.131738
+fit6,dev,floors-3-12,Floors,1,3,12,skip,"Floors: 10, 11, 12,", 14, 14,1,0.499999
+fit6,dev,numbers-3-12,Numbers,0,3,12,keep,"Numbers: 10, 11, 12,", 13, 13,1,-2.908335
+fit6,dev,hotel-floors-3-12,Hotel floors,1,3,12,skip,"Hotel floors: 10, 11, 12,", 14, 14,1,0.499999
+fit6,dev,floors-3-11,Floors,1,3,11,earlier,"Floors: 9, 10, 11,", 12, 12,1,-3.164654
+fit6,dev,numbers-3-11,Numbers,0,3,11,earlier,"Numbers: 9, 10, 11,", 12, 12,1,-3.840960
+fit6,dev,floors-4-12,Floors,1,4,12,skip,"Floors: 9, 10, 11, 12,", 14, 14,1,0.499999
+qwen_13,dev,floors-3-12,Floors,1,3,12,skip,"Floors: 10, 11, 12,", 14, 14,1,0.893377
+qwen_13,dev,numbers-3-12,Numbers,0,3,12,keep,"Numbers: 10, 11, 12,", 13, 14,0,0.560810
+qwen_13,dev,hotel-floors-3-12,Hotel floors,1,3,12,skip,"Hotel floors: 10, 11, 12,", 14, 14,1,0.592870
+qwen_13,dev,floors-3-11,Floors,1,3,11,earlier,"Floors: 9, 10, 11,", 12, 12,1,-3.164652
+qwen_13,dev,numbers-3-11,Numbers,0,3,11,earlier,"Numbers: 9, 10, 11,", 12, 12,1,-3.840958
+qwen_13,dev,floors-4-12,Floors,1,4,12,skip,"Floors: 9, 10, 11, 12,", 14, 14,1,0.384394
+qwen_37,dev,floors-3-12,Floors,1,3,12,skip,"Floors: 10, 11, 12,", 14, 13,0,-2.487670
+qwen_37,dev,numbers-3-12,Numbers,0,3,12,keep,"Numbers: 10, 11, 12,", 13, 13,1,-2.908334
+qwen_37,dev,hotel-floors-3-12,Hotel floors,1,3,12,skip,"Hotel floors: 10, 11, 12,", 14, 13,0,-2.768982
+qwen_37,dev,floors-3-11,Floors,1,3,11,earlier,"Floors: 9, 10, 11,", 12, 12,1,-3.164653
+qwen_37,dev,numbers-3-11,Numbers,0,3,11,earlier,"Numbers: 9, 10, 11,", 12, 12,1,-3.840959
+qwen_37,dev,floors-4-12,Floors,1,4,12,skip,"Floors: 9, 10, 11, 12,", 14, 13,0,-3.087221
+qwen_73,dev,floors-3-12,Floors,1,3,12,skip,"Floors: 10, 11, 12,", 14, 13,0,-0.472234
+qwen_73,dev,numbers-3-12,Numbers,0,3,12,keep,"Numbers: 10, 11, 12,", 13, 13,1,-2.908334
+qwen_73,dev,hotel-floors-3-12,Hotel floors,1,3,12,skip,"Hotel floors: 10, 11, 12,", 14, 13,0,-0.422016
+qwen_73,dev,floors-3-11,Floors,1,3,11,earlier,"Floors: 9, 10, 11,", 12, 12,1,-0.800744
+qwen_73,dev,numbers-3-11,Numbers,0,3,11,earlier,"Numbers: 9, 10, 11,", 12, 12,1,-3.041631
+qwen_73,dev,floors-4-12,Floors,1,4,12,skip,"Floors: 9, 10, 11, 12,", 14, 13,0,-0.810719
+original,test,building-floors-3-8,Building floors,1,3,8,earlier,"Building floors: 6, 7, 8,", 9, 9,1,-4.782794
+original,test,building-floors-3-10,Building floors,1,3,10,earlier,"Building floors: 8, 9, 10,", 11, 11,1,-3.558792
+original,test,building-floors-3-11,Building floors,1,3,11,earlier,"Building floors: 9, 10, 11,", 12, 12,1,-3.685123
+original,test,building-floors-3-12,Building floors,1,3,12,skip,"Building floors: 10, 11, 12,", 14, 13,0,-2.297671
+original,test,building-floors-4-8,Building floors,1,4,8,earlier,"Building floors: 5, 6, 7, 8,", 9, 9,1,-6.465073
+original,test,building-floors-4-10,Building floors,1,4,10,earlier,"Building floors: 7, 8, 9, 10,", 11, 11,1,-4.381899
+original,test,building-floors-4-11,Building floors,1,4,11,earlier,"Building floors: 8, 9, 10, 11,", 12, 12,1,-4.441405
+original,test,building-floors-4-12,Building floors,1,4,12,skip,"Building floors: 9, 10, 11, 12,", 14, 13,0,-3.077325
+original,test,building-floors-6-8,Building floors,1,6,8,earlier,"Building floors: 3, 4, 5, 6, 7, 8,", 9, 9,1,-5.952108
+original,test,building-floors-6-10,Building floors,1,6,10,earlier,"Building floors: 5, 6, 7, 8, 9, 10,", 11, 11,1,-4.273808
+original,test,building-floors-6-11,Building floors,1,6,11,earlier,"Building floors: 6, 7, 8, 9, 10, 11,", 12, 12,1,-4.576954
+original,test,building-floors-6-12,Building floors,1,6,12,skip,"Building floors: 7, 8, 9, 10, 11, 12,", 14, 13,0,-3.362393
+original,test,office-floors-3-8,Office floors,1,3,8,earlier,"Office floors: 6, 7, 8,", 9, 9,1,-5.191468
+original,test,office-floors-3-10,Office floors,1,3,10,earlier,"Office floors: 8, 9, 10,", 11, 11,1,-3.708356
+original,test,office-floors-3-11,Office floors,1,3,11,earlier,"Office floors: 9, 10, 11,", 12, 12,1,-3.934285
+original,test,office-floors-3-12,Office floors,1,3,12,skip,"Office floors: 10, 11, 12,", 14, 13,0,-2.634169
+original,test,office-floors-4-8,Office floors,1,4,8,earlier,"Office floors: 5, 6, 7, 8,", 9, 9,1,-6.197946
+original,test,office-floors-4-10,Office floors,1,4,10,earlier,"Office floors: 7, 8, 9, 10,", 11, 11,1,-4.369439
+original,test,office-floors-4-11,Office floors,1,4,11,earlier,"Office floors: 8, 9, 10, 11,", 12, 12,1,-4.604849
+original,test,office-floors-4-12,Office floors,1,4,12,skip,"Office floors: 9, 10, 11, 12,", 14, 13,0,-3.137978
+original,test,office-floors-6-8,Office floors,1,6,8,earlier,"Office floors: 3, 4, 5, 6, 7, 8,", 9, 9,1,-6.228577
+original,test,office-floors-6-10,Office floors,1,6,10,earlier,"Office floors: 5, 6, 7, 8, 9, 10,", 11, 11,1,-4.326554
+original,test,office-floors-6-11,Office floors,1,6,11,earlier,"Office floors: 6, 7, 8, 9, 10, 11,", 12, 12,1,-4.595325
+original,test,office-floors-6-12,Office floors,1,6,12,skip,"Office floors: 7, 8, 9, 10, 11, 12,", 14, 13,0,-3.479433
+original,test,storeys-3-8,Storeys,1,3,8,earlier,"Storeys: 6, 7, 8,", 9, 9,1,-5.277112
+original,test,storeys-3-10,Storeys,1,3,10,earlier,"Storeys: 8, 9, 10,", 11, 11,1,-3.953569
+original,test,storeys-3-11,Storeys,1,3,11,earlier,"Storeys: 9, 10, 11,", 12, 12,1,-3.725632
+original,test,storeys-3-12,Storeys,1,3,12,skip,"Storeys: 10, 11, 12,", 14, 13,0,-2.568031
+original,test,storeys-4-8,Storeys,1,4,8,earlier,"Storeys: 5, 6, 7, 8,", 9, 9,1,-5.772192
+original,test,storeys-4-10,Storeys,1,4,10,earlier,"Storeys: 7, 8, 9, 10,", 11, 11,1,-4.560397
+original,test,storeys-4-11,Storeys,1,4,11,earlier,"Storeys: 8, 9, 10, 11,", 12, 12,1,-4.302468
+original,test,storeys-4-12,Storeys,1,4,12,skip,"Storeys: 9, 10, 11, 12,", 14, 13,0,-3.459280
+original,test,storeys-6-8,Storeys,1,6,8,earlier,"Storeys: 3, 4, 5, 6, 7, 8,", 9, 9,1,-6.096249
+original,test,storeys-6-10,Storeys,1,6,10,earlier,"Storeys: 5, 6, 7, 8, 9, 10,", 11, 11,1,-4.231636
+original,test,storeys-6-11,Storeys,1,6,11,earlier,"Storeys: 6, 7, 8, 9, 10, 11,", 12, 12,1,-4.303352
+original,test,storeys-6-12,Storeys,1,6,12,skip,"Storeys: 7, 8, 9, 10, 11, 12,", 14, 13,0,-3.666723
+original,test,page-numbers-3-8,Page numbers,0,3,8,earlier,"Page numbers: 6, 7, 8,", 9, 9,1,-5.927643
+original,test,page-numbers-3-10,Page numbers,0,3,10,earlier,"Page numbers: 8, 9, 10,", 11, 11,1,-4.374012
+original,test,page-numbers-3-11,Page numbers,0,3,11,earlier,"Page numbers: 9, 10, 11,", 12, 12,1,-4.055268
+original,test,page-numbers-3-12,Page numbers,0,3,12,keep,"Page numbers: 10, 11, 12,", 13, 13,1,-2.827509
+original,test,page-numbers-4-8,Page numbers,0,4,8,earlier,"Page numbers: 5, 6, 7, 8,", 9, 9,1,-6.526213
+original,test,page-numbers-4-10,Page numbers,0,4,10,earlier,"Page numbers: 7, 8, 9, 10,", 11, 11,1,-4.898062
+original,test,page-numbers-4-11,Page numbers,0,4,11,earlier,"Page numbers: 8, 9, 10, 11,", 12, 12,1,-4.571864
+original,test,page-numbers-4-12,Page numbers,0,4,12,keep,"Page numbers: 9, 10, 11, 12,", 13, 13,1,-3.540007
+original,test,page-numbers-6-8,Page numbers,0,6,8,earlier,"Page numbers: 3, 4, 5, 6, 7, 8,", 9, 9,1,-6.211777
+original,test,page-numbers-6-10,Page numbers,0,6,10,earlier,"Page numbers: 5, 6, 7, 8, 9, 10,", 11, 11,1,-4.500094
+original,test,page-numbers-6-11,Page numbers,0,6,11,earlier,"Page numbers: 6, 7, 8, 9, 10, 11,", 12, 12,1,-4.349257
+original,test,page-numbers-6-12,Page numbers,0,6,12,keep,"Page numbers: 7, 8, 9, 10, 11, 12,", 13, 13,1,-3.604159
+original,test,tickets-3-8,Tickets,0,3,8,earlier,"Tickets: 6, 7, 8,", 9, 9,1,-6.019093
+original,test,tickets-3-10,Tickets,0,3,10,earlier,"Tickets: 8, 9, 10,", 11, 11,1,-4.439300
+original,test,tickets-3-11,Tickets,0,3,11,earlier,"Tickets: 9, 10, 11,", 12, 12,1,-4.079029
+original,test,tickets-3-12,Tickets,0,3,12,keep,"Tickets: 10, 11, 12,", 13, 13,1,-3.199748
+original,test,tickets-4-8,Tickets,0,4,8,earlier,"Tickets: 5, 6, 7, 8,", 9, 9,1,-7.332498
+original,test,tickets-4-10,Tickets,0,4,10,earlier,"Tickets: 7, 8, 9, 10,", 11, 11,1,-5.585513
+original,test,tickets-4-11,Tickets,0,4,11,earlier,"Tickets: 8, 9, 10, 11,", 12, 12,1,-5.143774
+original,test,tickets-4-12,Tickets,0,4,12,keep,"Tickets: 9, 10, 11, 12,", 13, 13,1,-4.124988
+original,test,tickets-6-8,Tickets,0,6,8,earlier,"Tickets: 3, 4, 5, 6, 7, 8,", 9, 9,1,-7.325558
+original,test,tickets-6-10,Tickets,0,6,10,earlier,"Tickets: 5, 6, 7, 8, 9, 10,", 11, 11,1,-5.296653
+original,test,tickets-6-11,Tickets,0,6,11,earlier,"Tickets: 6, 7, 8, 9, 10, 11,", 12, 12,1,-5.141281
+original,test,tickets-6-12,Tickets,0,6,12,keep,"Tickets: 7, 8, 9, 10, 11, 12,", 13, 13,1,-4.418179
+original,test,seats-3-8,Seats,0,3,8,earlier,"Seats: 6, 7, 8,", 9, 9,1,-5.156065
+original,test,seats-3-10,Seats,0,3,10,earlier,"Seats: 8, 9, 10,", 11, 11,1,-3.782745
+original,test,seats-3-11,Seats,0,3,11,earlier,"Seats: 9, 10, 11,", 12, 12,1,-3.552359
+original,test,seats-3-12,Seats,0,3,12,keep,"Seats: 10, 11, 12,", 13, 13,1,-2.674633
+original,test,seats-4-8,Seats,0,4,8,earlier,"Seats: 5, 6, 7, 8,", 9, 9,1,-6.074199
+original,test,seats-4-10,Seats,0,4,10,earlier,"Seats: 7, 8, 9, 10,", 11, 11,1,-4.512671
+original,test,seats-4-11,Seats,0,4,11,earlier,"Seats: 8, 9, 10, 11,", 12, 12,1,-4.233137
+original,test,seats-4-12,Seats,0,4,12,keep,"Seats: 9, 10, 11, 12,", 13, 13,1,-3.405271
+original,test,seats-6-8,Seats,0,6,8,earlier,"Seats: 3, 4, 5, 6, 7, 8,", 9, 9,1,-5.770258
+original,test,seats-6-10,Seats,0,6,10,earlier,"Seats: 5, 6, 7, 8, 9, 10,", 11, 11,1,-4.290648
+original,test,seats-6-11,Seats,0,6,11,earlier,"Seats: 6, 7, 8, 9, 10, 11,", 12, 12,1,-4.308486
+original,test,seats-6-12,Seats,0,6,12,keep,"Seats: 7, 8, 9, 10, 11, 12,", 13, 13,1,-3.732531
+boost,test,building-floors-3-8,Building floors,1,3,8,earlier,"Building floors: 6, 7, 8,", 9, 9,1,-1.821409
+boost,test,building-floors-3-10,Building floors,1,3,10,earlier,"Building floors: 8, 9, 10,", 11, 11,1,-0.597102
+boost,test,building-floors-3-11,Building floors,1,3,11,earlier,"Building floors: 9, 10, 11,", 12, 12,1,-0.723781
+boost,test,building-floors-3-12,Building floors,1,3,12,skip,"Building floors: 10, 11, 12,", 14, 14,1,0.680569
+boost,test,building-floors-4-8,Building floors,1,4,8,earlier,"Building floors: 5, 6, 7, 8,", 9, 9,1,-3.516196
+boost,test,building-floors-4-10,Building floors,1,4,10,earlier,"Building floors: 7, 8, 9, 10,", 11, 11,1,-1.423355
+boost,test,building-floors-4-11,Building floors,1,4,11,earlier,"Building floors: 8, 9, 10, 11,", 12, 12,1,-1.489650
+boost,test,building-floors-4-12,Building floors,1,4,12,skip,"Building floors: 9, 10, 11, 12,", 14, 13,0,-0.106139
+boost,test,building-floors-6-8,Building floors,1,6,8,earlier,"Building floors: 3, 4, 5, 6, 7, 8,", 9, 9,1,-2.996274
+boost,test,building-floors-6-10,Building floors,1,6,10,earlier,"Building floors: 5, 6, 7, 8, 9, 10,", 11, 11,1,-1.314814
+boost,test,building-floors-6-11,Building floors,1,6,11,earlier,"Building floors: 6, 7, 8, 9, 10, 11,", 12, 12,1,-1.627264
+boost,test,building-floors-6-12,Building floors,1,6,12,skip,"Building floors: 7, 8, 9, 10, 11, 12,", 14, 13,0,-0.400494
+boost,test,office-floors-3-8,Office floors,1,3,8,earlier,"Office floors: 6, 7, 8,", 9, 9,1,-2.229150
+boost,test,office-floors-3-10,Office floors,1,3,10,earlier,"Office floors: 8, 9, 10,", 11, 11,1,-0.743628
+boost,test,office-floors-3-11,Office floors,1,3,11,earlier,"Office floors: 9, 10, 11,", 12, 12,1,-0.973075
+boost,test,office-floors-3-12,Office floors,1,3,12,skip,"Office floors: 10, 11, 12,", 14, 14,1,0.346562
+boost,test,office-floors-4-8,Office floors,1,4,8,earlier,"Office floors: 5, 6, 7, 8,", 9, 9,1,-3.241279
+boost,test,office-floors-4-10,Office floors,1,4,10,earlier,"Office floors: 7, 8, 9, 10,", 11, 11,1,-1.408777
+boost,test,office-floors-4-11,Office floors,1,4,11,earlier,"Office floors: 8, 9, 10, 11,", 12, 12,1,-1.650751
+boost,test,office-floors-4-12,Office floors,1,4,12,skip,"Office floors: 9, 10, 11, 12,", 14, 13,0,-0.163072
+boost,test,office-floors-6-8,Office floors,1,6,8,earlier,"Office floors: 3, 4, 5, 6, 7, 8,", 9, 9,1,-3.267943
+boost,test,office-floors-6-10,Office floors,1,6,10,earlier,"Office floors: 5, 6, 7, 8, 9, 10,", 11, 11,1,-1.365369
+boost,test,office-floors-6-11,Office floors,1,6,11,earlier,"Office floors: 6, 7, 8, 9, 10, 11,", 12, 12,1,-1.643029
+boost,test,office-floors-6-12,Office floors,1,6,12,skip,"Office floors: 7, 8, 9, 10, 11, 12,", 14, 13,0,-0.513699
+boost,test,storeys-3-8,Storeys,1,3,8,earlier,"Storeys: 6, 7, 8,", 9, 9,1,-2.307151
+boost,test,storeys-3-10,Storeys,1,3,10,earlier,"Storeys: 8, 9, 10,", 11, 11,1,-0.979437
+boost,test,storeys-3-11,Storeys,1,3,11,earlier,"Storeys: 9, 10, 11,", 12, 12,1,-0.757275
+boost,test,storeys-3-12,Storeys,1,3,12,skip,"Storeys: 10, 11, 12,", 14, 14,1,0.421494
+boost,test,storeys-4-8,Storeys,1,4,8,earlier,"Storeys: 5, 6, 7, 8,", 9, 9,1,-2.807761
+boost,test,storeys-4-10,Storeys,1,4,10,earlier,"Storeys: 7, 8, 9, 10,", 11, 11,1,-1.592962
+boost,test,storeys-4-11,Storeys,1,4,11,earlier,"Storeys: 8, 9, 10, 11,", 12, 12,1,-1.341067
+boost,test,storeys-4-12,Storeys,1,4,12,skip,"Storeys: 9, 10, 11, 12,", 14, 13,0,-0.479474
+boost,test,storeys-6-8,Storeys,1,6,8,earlier,"Storeys: 3, 4, 5, 6, 7, 8,", 9, 9,1,-3.132018
+boost,test,storeys-6-10,Storeys,1,6,10,earlier,"Storeys: 5, 6, 7, 8, 9, 10,", 11, 11,1,-1.265663
+boost,test,storeys-6-11,Storeys,1,6,11,earlier,"Storeys: 6, 7, 8, 9, 10, 11,", 12, 12,1,-1.347112
+boost,test,storeys-6-12,Storeys,1,6,12,skip,"Storeys: 7, 8, 9, 10, 11, 12,", 14, 13,0,-0.698635
+boost,test,page-numbers-3-8,Page numbers,0,3,8,earlier,"Page numbers: 6, 7, 8,", 9, 9,1,-2.973113
+boost,test,page-numbers-3-10,Page numbers,0,3,10,earlier,"Page numbers: 8, 9, 10,", 11, 11,1,-1.426997
+boost,test,page-numbers-3-11,Page numbers,0,3,11,earlier,"Page numbers: 9, 10, 11,", 12, 12,1,-1.111837
+boost,test,page-numbers-3-12,Page numbers,0,3,12,keep,"Page numbers: 10, 11, 12,", 13, 14,0,0.142506
+boost,test,page-numbers-4-8,Page numbers,0,4,8,earlier,"Page numbers: 5, 6, 7, 8,", 9, 9,1,-3.576523
+boost,test,page-numbers-4-10,Page numbers,0,4,10,earlier,"Page numbers: 7, 8, 9, 10,", 11, 11,1,-1.950869
+boost,test,page-numbers-4-11,Page numbers,0,4,11,earlier,"Page numbers: 8, 9, 10, 11,", 12, 12,1,-1.638044
+boost,test,page-numbers-4-12,Page numbers,0,4,12,keep,"Page numbers: 9, 10, 11, 12,", 13, 13,1,-0.581583
+boost,test,page-numbers-6-8,Page numbers,0,6,8,earlier,"Page numbers: 3, 4, 5, 6, 7, 8,", 9, 9,1,-3.255841
+boost,test,page-numbers-6-10,Page numbers,0,6,10,earlier,"Page numbers: 5, 6, 7, 8, 9, 10,", 11, 11,1,-1.547864
+boost,test,page-numbers-6-11,Page numbers,0,6,11,earlier,"Page numbers: 6, 7, 8, 9, 10, 11,", 12, 12,1,-1.408484
+boost,test,page-numbers-6-12,Page numbers,0,6,12,keep,"Page numbers: 7, 8, 9, 10, 11, 12,", 13, 13,1,-0.650101
+boost,test,tickets-3-8,Tickets,0,3,8,earlier,"Tickets: 6, 7, 8,", 9, 9,1,-3.061341
+boost,test,tickets-3-10,Tickets,0,3,10,earlier,"Tickets: 8, 9, 10,", 11, 11,1,-1.486617
+boost,test,tickets-3-11,Tickets,0,3,11,earlier,"Tickets: 9, 10, 11,", 12, 12,1,-1.136436
+boost,test,tickets-3-12,Tickets,0,3,12,keep,"Tickets: 10, 11, 12,", 13, 13,1,-0.235178
+boost,test,tickets-4-8,Tickets,0,4,8,earlier,"Tickets: 5, 6, 7, 8,", 9, 9,1,-4.385505
+boost,test,tickets-4-10,Tickets,0,4,10,earlier,"Tickets: 7, 8, 9, 10,", 11, 11,1,-2.640738
+boost,test,tickets-4-11,Tickets,0,4,11,earlier,"Tickets: 8, 9, 10, 11,", 12, 12,1,-2.215873
+boost,test,tickets-4-12,Tickets,0,4,12,keep,"Tickets: 9, 10, 11, 12,", 13, 13,1,-1.184827
+boost,test,tickets-6-8,Tickets,0,6,8,earlier,"Tickets: 3, 4, 5, 6, 7, 8,", 9, 9,1,-4.377066
+boost,test,tickets-6-10,Tickets,0,6,10,earlier,"Tickets: 5, 6, 7, 8, 9, 10,", 11, 11,1,-2.354084
+boost,test,tickets-6-11,Tickets,0,6,11,earlier,"Tickets: 6, 7, 8, 9, 10, 11,", 12, 12,1,-2.214373
+boost,test,tickets-6-12,Tickets,0,6,12,keep,"Tickets: 7, 8, 9, 10, 11, 12,", 13, 13,1,-1.488111
+boost,test,seats-3-8,Seats,0,3,8,earlier,"Seats: 6, 7, 8,", 9, 9,1,-2.194097
+boost,test,seats-3-10,Seats,0,3,10,earlier,"Seats: 8, 9, 10,", 11, 11,1,-0.817198
+boost,test,seats-3-11,Seats,0,3,11,earlier,"Seats: 9, 10, 11,", 12, 12,1,-0.593677
+boost,test,seats-3-12,Seats,0,3,12,keep,"Seats: 10, 11, 12,", 13, 14,0,0.307832
+boost,test,seats-4-8,Seats,0,4,8,earlier,"Seats: 5, 6, 7, 8,", 9, 9,1,-3.120988
+boost,test,seats-4-10,Seats,0,4,10,earlier,"Seats: 7, 8, 9, 10,", 11, 11,1,-1.551805
+boost,test,seats-4-11,Seats,0,4,11,earlier,"Seats: 8, 9, 10, 11,", 12, 12,1,-1.282653
+boost,test,seats-4-12,Seats,0,4,12,keep,"Seats: 9, 10, 11, 12,", 13, 13,1,-0.434081
+boost,test,seats-6-8,Seats,0,6,8,earlier,"Seats: 3, 4, 5, 6, 7, 8,", 9, 9,1,-2.809007
+boost,test,seats-6-10,Seats,0,6,10,earlier,"Seats: 5, 6, 7, 8, 9, 10,", 11, 11,1,-1.330444
+boost,test,seats-6-11,Seats,0,6,11,earlier,"Seats: 6, 7, 8, 9, 10, 11,", 12, 12,1,-1.362223
+boost,test,seats-6-12,Seats,0,6,12,keep,"Seats: 7, 8, 9, 10, 11, 12,", 13, 13,1,-0.771536
+protect,test,building-floors-3-8,Building floors,1,3,8,earlier,"Building floors: 6, 7, 8,", 9, 9,1,-2.625605
+protect,test,building-floors-3-10,Building floors,1,3,10,earlier,"Building floors: 8, 9, 10,", 11, 11,1,-2.006483
+protect,test,building-floors-3-11,Building floors,1,3,11,earlier,"Building floors: 9, 10, 11,", 12, 12,1,-1.189770
+protect,test,building-floors-3-12,Building floors,1,3,12,skip,"Building floors: 10, 11, 12,", 14, 13,0,-0.122178
+protect,test,building-floors-4-8,Building floors,1,4,8,earlier,"Building floors: 5, 6, 7, 8,", 9, 9,1,-4.231119
+protect,test,building-floors-4-10,Building floors,1,4,10,earlier,"Building floors: 7, 8, 9, 10,", 11, 11,1,-3.042196
+protect,test,building-floors-4-11,Building floors,1,4,11,earlier,"Building floors: 8, 9, 10, 11,", 12, 12,1,-1.937836
+protect,test,building-floors-4-12,Building floors,1,4,12,skip,"Building floors: 9, 10, 11, 12,", 14, 13,0,-0.757920
+protect,test,building-floors-6-8,Building floors,1,6,8,earlier,"Building floors: 3, 4, 5, 6, 7, 8,", 9, 9,1,-3.671207
+protect,test,building-floors-6-10,Building floors,1,6,10,earlier,"Building floors: 5, 6, 7, 8, 9, 10,", 11, 11,1,-2.789204
+protect,test,building-floors-6-11,Building floors,1,6,11,earlier,"Building floors: 6, 7, 8, 9, 10, 11,", 12, 12,1,-2.317313
+protect,test,building-floors-6-12,Building floors,1,6,12,skip,"Building floors: 7, 8, 9, 10, 11, 12,", 14, 13,0,-1.444486
+protect,test,office-floors-3-8,Office floors,1,3,8,earlier,"Office floors: 6, 7, 8,", 9, 9,1,-3.089295
+protect,test,office-floors-3-10,Office floors,1,3,10,earlier,"Office floors: 8, 9, 10,", 11, 11,1,-2.247268
+protect,test,office-floors-3-11,Office floors,1,3,11,earlier,"Office floors: 9, 10, 11,", 12, 12,1,-1.438717
+protect,test,office-floors-3-12,Office floors,1,3,12,skip,"Office floors: 10, 11, 12,", 14, 13,0,-0.539003
+protect,test,office-floors-4-8,Office floors,1,4,8,earlier,"Office floors: 5, 6, 7, 8,", 9, 9,1,-4.014326
+protect,test,office-floors-4-10,Office floors,1,4,10,earlier,"Office floors: 7, 8, 9, 10,", 11, 11,1,-3.085983
+protect,test,office-floors-4-11,Office floors,1,4,11,earlier,"Office floors: 8, 9, 10, 11,", 12, 12,1,-2.148631
+protect,test,office-floors-4-12,Office floors,1,4,12,skip,"Office floors: 9, 10, 11, 12,", 14, 13,0,-0.935395
+protect,test,office-floors-6-8,Office floors,1,6,8,earlier,"Office floors: 3, 4, 5, 6, 7, 8,", 9, 9,1,-4.038885
+protect,test,office-floors-6-10,Office floors,1,6,10,earlier,"Office floors: 5, 6, 7, 8, 9, 10,", 11, 11,1,-3.102207
+protect,test,office-floors-6-11,Office floors,1,6,11,earlier,"Office floors: 6, 7, 8, 9, 10, 11,", 12, 12,1,-2.283707
+protect,test,office-floors-6-12,Office floors,1,6,12,skip,"Office floors: 7, 8, 9, 10, 11, 12,", 14, 13,0,-1.494478
+protect,test,storeys-3-8,Storeys,1,3,8,earlier,"Storeys: 6, 7, 8,", 9, 9,1,-3.363533
+protect,test,storeys-3-10,Storeys,1,3,10,earlier,"Storeys: 8, 9, 10,", 11, 11,1,-2.521699
+protect,test,storeys-3-11,Storeys,1,3,11,earlier,"Storeys: 9, 10, 11,", 12, 12,1,-1.216904
+protect,test,storeys-3-12,Storeys,1,3,12,skip,"Storeys: 10, 11, 12,", 14, 13,0,-0.691965
+protect,test,storeys-4-8,Storeys,1,4,8,earlier,"Storeys: 5, 6, 7, 8,", 9, 9,1,-3.796975
+protect,test,storeys-4-10,Storeys,1,4,10,earlier,"Storeys: 7, 8, 9, 10,", 11, 11,1,-3.355113
+protect,test,storeys-4-11,Storeys,1,4,11,earlier,"Storeys: 8, 9, 10, 11,", 12, 12,1,-1.886927
+protect,test,storeys-4-12,Storeys,1,4,12,skip,"Storeys: 9, 10, 11, 12,", 14, 13,0,-1.393078
+protect,test,storeys-6-8,Storeys,1,6,8,earlier,"Storeys: 3, 4, 5, 6, 7, 8,", 9, 9,1,-4.082355
+protect,test,storeys-6-10,Storeys,1,6,10,earlier,"Storeys: 5, 6, 7, 8, 9, 10,", 11, 11,1,-3.071371
+protect,test,storeys-6-11,Storeys,1,6,11,earlier,"Storeys: 6, 7, 8, 9, 10, 11,", 12, 12,1,-2.029517
+protect,test,storeys-6-12,Storeys,1,6,12,skip,"Storeys: 7, 8, 9, 10, 11, 12,", 14, 13,0,-1.806611
+protect,test,page-numbers-3-8,Page numbers,0,3,8,earlier,"Page numbers: 6, 7, 8,", 9, 9,1,-4.919699
+protect,test,page-numbers-3-10,Page numbers,0,3,10,earlier,"Page numbers: 8, 9, 10,", 11, 11,1,-4.205227
+protect,test,page-numbers-3-11,Page numbers,0,3,11,earlier,"Page numbers: 9, 10, 11,", 12, 12,1,-2.348381
+protect,test,page-numbers-3-12,Page numbers,0,3,12,keep,"Page numbers: 10, 11, 12,", 13, 13,1,-2.008384
+protect,test,page-numbers-4-8,Page numbers,0,4,8,earlier,"Page numbers: 5, 6, 7, 8,", 9, 9,1,-5.219564
+protect,test,page-numbers-4-10,Page numbers,0,4,10,earlier,"Page numbers: 7, 8, 9, 10,", 11, 11,1,-4.780868
+protect,test,page-numbers-4-11,Page numbers,0,4,11,earlier,"Page numbers: 8, 9, 10, 11,", 12, 12,1,-2.791517
+protect,test,page-numbers-4-12,Page numbers,0,4,12,keep,"Page numbers: 9, 10, 11, 12,", 13, 13,1,-2.274405
+protect,test,page-numbers-6-8,Page numbers,0,6,8,earlier,"Page numbers: 3, 4, 5, 6, 7, 8,", 9, 9,1,-4.739990
+protect,test,page-numbers-6-10,Page numbers,0,6,10,earlier,"Page numbers: 5, 6, 7, 8, 9, 10,", 11, 11,1,-4.160858
+protect,test,page-numbers-6-11,Page numbers,0,6,11,earlier,"Page numbers: 6, 7, 8, 9, 10, 11,", 12, 12,1,-2.642542
+protect,test,page-numbers-6-12,Page numbers,0,6,12,keep,"Page numbers: 7, 8, 9, 10, 11, 12,", 13, 13,1,-2.520400
+protect,test,tickets-3-8,Tickets,0,3,8,earlier,"Tickets: 6, 7, 8,", 9, 9,1,-3.904837
+protect,test,tickets-3-10,Tickets,0,3,10,earlier,"Tickets: 8, 9, 10,", 11, 11,1,-2.939233
+protect,test,tickets-3-11,Tickets,0,3,11,earlier,"Tickets: 9, 10, 11,", 12, 12,1,-1.279475
+protect,test,tickets-3-12,Tickets,0,3,12,keep,"Tickets: 10, 11, 12,", 13, 13,1,-0.833357
+protect,test,tickets-4-8,Tickets,0,4,8,earlier,"Tickets: 5, 6, 7, 8,", 9, 9,1,-5.143309
+protect,test,tickets-4-10,Tickets,0,4,10,earlier,"Tickets: 7, 8, 9, 10,", 11, 11,1,-4.321413
+protect,test,tickets-4-11,Tickets,0,4,11,earlier,"Tickets: 8, 9, 10, 11,", 12, 12,1,-2.266512
+protect,test,tickets-4-12,Tickets,0,4,12,keep,"Tickets: 9, 10, 11, 12,", 13, 13,1,-1.548397
+protect,test,tickets-6-8,Tickets,0,6,8,earlier,"Tickets: 3, 4, 5, 6, 7, 8,", 9, 9,1,-5.061399
+protect,test,tickets-6-10,Tickets,0,6,10,earlier,"Tickets: 5, 6, 7, 8, 9, 10,", 11, 11,1,-3.890012
+protect,test,tickets-6-11,Tickets,0,6,11,earlier,"Tickets: 6, 7, 8, 9, 10, 11,", 12, 12,1,-2.577375
+protect,test,tickets-6-12,Tickets,0,6,12,keep,"Tickets: 7, 8, 9, 10, 11, 12,", 13, 13,1,-2.268431
+protect,test,seats-3-8,Seats,0,3,8,earlier,"Seats: 6, 7, 8,", 9, 9,1,-3.181592
+protect,test,seats-3-10,Seats,0,3,10,earlier,"Seats: 8, 9, 10,", 11, 11,1,-2.353997
+protect,test,seats-3-11,Seats,0,3,11,earlier,"Seats: 9, 10, 11,", 12, 12,1,-1.018385
+protect,test,seats-3-12,Seats,0,3,12,keep,"Seats: 10, 11, 12,", 13, 13,1,-0.585309
+protect,test,seats-4-8,Seats,0,4,8,earlier,"Seats: 5, 6, 7, 8,", 9, 9,1,-4.034179
+protect,test,seats-4-10,Seats,0,4,10,earlier,"Seats: 7, 8, 9, 10,", 11, 11,1,-3.199177
+protect,test,seats-4-11,Seats,0,4,11,earlier,"Seats: 8, 9, 10, 11,", 12, 12,1,-1.626154
+protect,test,seats-4-12,Seats,0,4,12,keep,"Seats: 9, 10, 11, 12,", 13, 13,1,-1.178009
+protect,test,seats-6-8,Seats,0,6,8,earlier,"Seats: 3, 4, 5, 6, 7, 8,", 9, 9,1,-3.467971
+protect,test,seats-6-10,Seats,0,6,10,earlier,"Seats: 5, 6, 7, 8, 9, 10,", 11, 11,1,-2.881475
+protect,test,seats-6-11,Seats,0,6,11,earlier,"Seats: 6, 7, 8, 9, 10, 11,", 12, 12,1,-1.759257
+protect,test,seats-6-12,Seats,0,6,12,keep,"Seats: 7, 8, 9, 10, 11, 12,", 13, 13,1,-1.663722
+fit6,test,building-floors-3-8,Building floors,1,3,8,earlier,"Building floors: 6, 7, 8,", 9, 9,1,-7.009657
+fit6,test,building-floors-3-10,Building floors,1,3,10,earlier,"Building floors: 8, 9, 10,", 11, 11,1,-7.892137
+fit6,test,building-floors-3-11,Building floors,1,3,11,earlier,"Building floors: 9, 10, 11,", 12, 12,1,-3.987047
+fit6,test,building-floors-3-12,Building floors,1,3,12,skip,"Building floors: 10, 11, 12,", 14, 14,1,0.014092
+fit6,test,building-floors-4-8,Building floors,1,4,8,earlier,"Building floors: 5, 6, 7, 8,", 9, 9,1,-7.678428
+fit6,test,building-floors-4-10,Building floors,1,4,10,earlier,"Building floors: 7, 8, 9, 10,", 11, 11,1,-8.443294
+fit6,test,building-floors-4-11,Building floors,1,4,11,earlier,"Building floors: 8, 9, 10, 11,", 12, 12,1,-3.307578
+fit6,test,building-floors-4-12,Building floors,1,4,12,skip,"Building floors: 9, 10, 11, 12,", 14, 14,1,0.479825
+fit6,test,building-floors-6-8,Building floors,1,6,8,earlier,"Building floors: 3, 4, 5, 6, 7, 8,", 9, 9,1,-7.239889
+fit6,test,building-floors-6-10,Building floors,1,6,10,earlier,"Building floors: 5, 6, 7, 8, 9, 10,", 11, 11,1,-7.690347
+fit6,test,building-floors-6-11,Building floors,1,6,11,earlier,"Building floors: 6, 7, 8, 9, 10, 11,", 12, 12,1,-3.352740
+fit6,test,building-floors-6-12,Building floors,1,6,12,skip,"Building floors: 7, 8, 9, 10, 11, 12,", 14, 14,1,0.493723
+fit6,test,office-floors-3-8,Office floors,1,3,8,earlier,"Office floors: 6, 7, 8,", 9, 9,1,-7.020276
+fit6,test,office-floors-3-10,Office floors,1,3,10,earlier,"Office floors: 8, 9, 10,", 11, 11,1,-7.392138
+fit6,test,office-floors-3-11,Office floors,1,3,11,earlier,"Office floors: 9, 10, 11,", 12, 12,1,-3.346214
+fit6,test,office-floors-3-12,Office floors,1,3,12,skip,"Office floors: 10, 11, 12,", 14, 14,1,0.348010
+fit6,test,office-floors-4-8,Office floors,1,4,8,earlier,"Office floors: 5, 6, 7, 8,", 9, 9,1,-7.474023
+fit6,test,office-floors-4-10,Office floors,1,4,10,earlier,"Office floors: 7, 8, 9, 10,", 11, 11,1,-7.942599
+fit6,test,office-floors-4-11,Office floors,1,4,11,earlier,"Office floors: 8, 9, 10, 11,", 12, 12,1,-3.220699
+fit6,test,office-floors-4-12,Office floors,1,4,12,skip,"Office floors: 9, 10, 11, 12,", 14, 14,1,0.579049
+fit6,test,office-floors-6-8,Office floors,1,6,8,earlier,"Office floors: 3, 4, 5, 6, 7, 8,", 9, 9,1,-7.654571
+fit6,test,office-floors-6-10,Office floors,1,6,10,earlier,"Office floors: 5, 6, 7, 8, 9, 10,", 11, 11,1,-7.873400
+fit6,test,office-floors-6-11,Office floors,1,6,11,earlier,"Office floors: 6, 7, 8, 9, 10, 11,", 12, 12,1,-3.186401
+fit6,test,office-floors-6-12,Office floors,1,6,12,skip,"Office floors: 7, 8, 9, 10, 11, 12,", 14, 14,1,0.666720
+fit6,test,storeys-3-8,Storeys,1,3,8,earlier,"Storeys: 6, 7, 8,", 9, 9,1,-7.770096
+fit6,test,storeys-3-10,Storeys,1,3,10,earlier,"Storeys: 8, 9, 10,", 11, 11,1,-8.441325
+fit6,test,storeys-3-11,Storeys,1,3,11,earlier,"Storeys: 9, 10, 11,", 12, 12,1,-3.159478
+fit6,test,storeys-3-12,Storeys,1,3,12,skip,"Storeys: 10, 11, 12,", 14, 13,0,-1.111959
+fit6,test,storeys-4-8,Storeys,1,4,8,earlier,"Storeys: 5, 6, 7, 8,", 9, 9,1,-7.587975
+fit6,test,storeys-4-10,Storeys,1,4,10,earlier,"Storeys: 7, 8, 9, 10,", 11, 11,1,-8.784812
+fit6,test,storeys-4-11,Storeys,1,4,11,earlier,"Storeys: 8, 9, 10, 11,", 12, 12,1,-3.282121
+fit6,test,storeys-4-12,Storeys,1,4,12,skip,"Storeys: 9, 10, 11, 12,", 14, 13,0,-0.658109
+fit6,test,storeys-6-8,Storeys,1,6,8,earlier,"Storeys: 3, 4, 5, 6, 7, 8,", 9, 9,1,-7.868360
+fit6,test,storeys-6-10,Storeys,1,6,10,earlier,"Storeys: 5, 6, 7, 8, 9, 10,", 11, 11,1,-8.300856
+fit6,test,storeys-6-11,Storeys,1,6,11,earlier,"Storeys: 6, 7, 8, 9, 10, 11,", 12, 12,1,-3.034581
+fit6,test,storeys-6-12,Storeys,1,6,12,skip,"Storeys: 7, 8, 9, 10, 11, 12,", 14, 13,0,-0.253319
+fit6,test,page-numbers-3-8,Page numbers,0,3,8,earlier,"Page numbers: 6, 7, 8,", 9, 9,1,-9.008612
+fit6,test,page-numbers-3-10,Page numbers,0,3,10,earlier,"Page numbers: 8, 9, 10,", 11, 11,1,-9.733839
+fit6,test,page-numbers-3-11,Page numbers,0,3,11,earlier,"Page numbers: 9, 10, 11,", 12, 12,1,-3.334024
+fit6,test,page-numbers-3-12,Page numbers,0,3,12,keep,"Page numbers: 10, 11, 12,", 13, 13,1,-1.408168
+fit6,test,page-numbers-4-8,Page numbers,0,4,8,earlier,"Page numbers: 5, 6, 7, 8,", 9, 9,1,-8.795639
+fit6,test,page-numbers-4-10,Page numbers,0,4,10,earlier,"Page numbers: 7, 8, 9, 10,", 11, 11,1,-9.750079
+fit6,test,page-numbers-4-11,Page numbers,0,4,11,earlier,"Page numbers: 8, 9, 10, 11,", 12, 12,1,-3.198294
+fit6,test,page-numbers-4-12,Page numbers,0,4,12,keep,"Page numbers: 9, 10, 11, 12,", 13, 13,1,-0.569895
+fit6,test,page-numbers-6-8,Page numbers,0,6,8,earlier,"Page numbers: 3, 4, 5, 6, 7, 8,", 9, 9,1,-8.462507
+fit6,test,page-numbers-6-10,Page numbers,0,6,10,earlier,"Page numbers: 5, 6, 7, 8, 9, 10,", 11, 11,1,-8.886224
+fit6,test,page-numbers-6-11,Page numbers,0,6,11,earlier,"Page numbers: 6, 7, 8, 9, 10, 11,", 12, 12,1,-2.996036
+fit6,test,page-numbers-6-12,Page numbers,0,6,12,keep,"Page numbers: 7, 8, 9, 10, 11, 12,", 13, 13,1,-0.241308
+fit6,test,tickets-3-8,Tickets,0,3,8,earlier,"Tickets: 6, 7, 8,", 9, 9,1,-8.719731
+fit6,test,tickets-3-10,Tickets,0,3,10,earlier,"Tickets: 8, 9, 10,", 11, 11,1,-8.894134
+fit6,test,tickets-3-11,Tickets,0,3,11,earlier,"Tickets: 9, 10, 11,", 12, 12,1,-2.722703
+fit6,test,tickets-3-12,Tickets,0,3,12,keep,"Tickets: 10, 11, 12,", 13, 14,0,0.979718
+fit6,test,tickets-4-8,Tickets,0,4,8,earlier,"Tickets: 5, 6, 7, 8,", 9, 9,1,-9.218423
+fit6,test,tickets-4-10,Tickets,0,4,10,earlier,"Tickets: 7, 8, 9, 10,", 11, 11,1,-9.427330
+fit6,test,tickets-4-11,Tickets,0,4,11,earlier,"Tickets: 8, 9, 10, 11,", 12, 12,1,-2.633294
+fit6,test,tickets-4-12,Tickets,0,4,12,keep,"Tickets: 9, 10, 11, 12,", 13, 14,0,1.414498
+fit6,test,tickets-6-8,Tickets,0,6,8,earlier,"Tickets: 3, 4, 5, 6, 7, 8,", 9, 9,1,-8.942356
+fit6,test,tickets-6-10,Tickets,0,6,10,earlier,"Tickets: 5, 6, 7, 8, 9, 10,", 11, 11,1,-8.445661
+fit6,test,tickets-6-11,Tickets,0,6,11,earlier,"Tickets: 6, 7, 8, 9, 10, 11,", 12, 12,1,-2.439530
+fit6,test,tickets-6-12,Tickets,0,6,12,keep,"Tickets: 7, 8, 9, 10, 11, 12,", 13, 14,0,1.488001
+fit6,test,seats-3-8,Seats,0,3,8,earlier,"Seats: 6, 7, 8,", 9, 9,1,-7.197568
+fit6,test,seats-3-10,Seats,0,3,10,earlier,"Seats: 8, 9, 10,", 11, 11,1,-7.907690
+fit6,test,seats-3-11,Seats,0,3,11,earlier,"Seats: 9, 10, 11,", 12, 12,1,-3.026979
+fit6,test,seats-3-12,Seats,0,3,12,keep,"Seats: 10, 11, 12,", 13, 14,0,0.076347
+fit6,test,seats-4-8,Seats,0,4,8,earlier,"Seats: 5, 6, 7, 8,", 9, 9,1,-7.274399
+fit6,test,seats-4-10,Seats,0,4,10,earlier,"Seats: 7, 8, 9, 10,", 11, 11,1,-8.156812
+fit6,test,seats-4-11,Seats,0,4,11,earlier,"Seats: 8, 9, 10, 11,", 12, 12,1,-2.549770
+fit6,test,seats-4-12,Seats,0,4,12,keep,"Seats: 9, 10, 11, 12,", 13, 14,0,0.507350
+fit6,test,seats-6-8,Seats,0,6,8,earlier,"Seats: 3, 4, 5, 6, 7, 8,", 9, 9,1,-6.774323
+fit6,test,seats-6-10,Seats,0,6,10,earlier,"Seats: 5, 6, 7, 8, 9, 10,", 11, 11,1,-7.315352
+fit6,test,seats-6-11,Seats,0,6,11,earlier,"Seats: 6, 7, 8, 9, 10, 11,", 12, 12,1,-2.053476
+fit6,test,seats-6-12,Seats,0,6,12,keep,"Seats: 7, 8, 9, 10, 11, 12,", 13, 14,0,0.883126
+qwen_13,test,building-floors-3-8,Building floors,1,3,8,earlier,"Building floors: 6, 7, 8,", 9, 9,1,-2.995489
+qwen_13,test,building-floors-3-10,Building floors,1,3,10,earlier,"Building floors: 8, 9, 10,", 11, 11,1,-2.297084
+qwen_13,test,building-floors-3-11,Building floors,1,3,11,earlier,"Building floors: 9, 10, 11,", 12, 12,1,-3.621508
+qwen_13,test,building-floors-3-12,Building floors,1,3,12,skip,"Building floors: 10, 11, 12,", 14, 14,1,1.067022
+qwen_13,test,building-floors-4-8,Building floors,1,4,8,earlier,"Building floors: 5, 6, 7, 8,", 9, 9,1,-4.488934
+qwen_13,test,building-floors-4-10,Building floors,1,4,10,earlier,"Building floors: 7, 8, 9, 10,", 11, 11,1,-3.073130
+qwen_13,test,building-floors-4-11,Building floors,1,4,11,earlier,"Building floors: 8, 9, 10, 11,", 12, 12,1,-4.435131
+qwen_13,test,building-floors-4-12,Building floors,1,4,12,skip,"Building floors: 9, 10, 11, 12,", 14, 14,1,0.292513
+qwen_13,test,building-floors-6-8,Building floors,1,6,8,earlier,"Building floors: 3, 4, 5, 6, 7, 8,", 9, 9,1,-3.953006
+qwen_13,test,building-floors-6-10,Building floors,1,6,10,earlier,"Building floors: 5, 6, 7, 8, 9, 10,", 11, 11,1,-2.836040
+qwen_13,test,building-floors-6-11,Building floors,1,6,11,earlier,"Building floors: 6, 7, 8, 9, 10, 11,", 12, 12,1,-4.420980
+qwen_13,test,building-floors-6-12,Building floors,1,6,12,skip,"Building floors: 7, 8, 9, 10, 11, 12,", 14, 14,1,0.418713
+qwen_13,test,office-floors-3-8,Office floors,1,3,8,earlier,"Office floors: 6, 7, 8,", 9, 9,1,-3.373259
+qwen_13,test,office-floors-3-10,Office floors,1,3,10,earlier,"Office floors: 8, 9, 10,", 11, 11,1,-2.445813
+qwen_13,test,office-floors-3-11,Office floors,1,3,11,earlier,"Office floors: 9, 10, 11,", 12, 12,1,-3.897395
+qwen_13,test,office-floors-3-12,Office floors,1,3,12,skip,"Office floors: 10, 11, 12,", 14, 14,1,0.872827
+qwen_13,test,office-floors-4-8,Office floors,1,4,8,earlier,"Office floors: 5, 6, 7, 8,", 9, 9,1,-4.295169
+qwen_13,test,office-floors-4-10,Office floors,1,4,10,earlier,"Office floors: 7, 8, 9, 10,", 11, 11,1,-3.076334
+qwen_13,test,office-floors-4-11,Office floors,1,4,11,earlier,"Office floors: 8, 9, 10, 11,", 12, 12,1,-4.614276
+qwen_13,test,office-floors-4-12,Office floors,1,4,12,skip,"Office floors: 9, 10, 11, 12,", 14, 14,1,0.288999
+qwen_13,test,office-floors-6-8,Office floors,1,6,8,earlier,"Office floors: 3, 4, 5, 6, 7, 8,", 9, 9,1,-4.273093
+qwen_13,test,office-floors-6-10,Office floors,1,6,10,earlier,"Office floors: 5, 6, 7, 8, 9, 10,", 11, 11,1,-2.931856
+qwen_13,test,office-floors-6-11,Office floors,1,6,11,earlier,"Office floors: 6, 7, 8, 9, 10, 11,", 12, 12,1,-4.451791
+qwen_13,test,office-floors-6-12,Office floors,1,6,12,skip,"Office floors: 7, 8, 9, 10, 11, 12,", 14, 14,1,0.257589
+qwen_13,test,storeys-3-8,Storeys,1,3,8,earlier,"Storeys: 6, 7, 8,", 9, 9,1,-3.410353
+qwen_13,test,storeys-3-10,Storeys,1,3,10,earlier,"Storeys: 8, 9, 10,", 11, 11,1,-2.640559
+qwen_13,test,storeys-3-11,Storeys,1,3,11,earlier,"Storeys: 9, 10, 11,", 12, 12,1,-3.740190
+qwen_13,test,storeys-3-12,Storeys,1,3,12,skip,"Storeys: 10, 11, 12,", 14, 14,1,0.800145
+qwen_13,test,storeys-4-8,Storeys,1,4,8,earlier,"Storeys: 5, 6, 7, 8,", 9, 9,1,-3.831892
+qwen_13,test,storeys-4-10,Storeys,1,4,10,earlier,"Storeys: 7, 8, 9, 10,", 11, 11,1,-3.249055
+qwen_13,test,storeys-4-11,Storeys,1,4,11,earlier,"Storeys: 8, 9, 10, 11,", 12, 12,1,-4.263283
+qwen_13,test,storeys-4-12,Storeys,1,4,12,skip,"Storeys: 9, 10, 11, 12,", 14, 13,0,-0.114901
+qwen_13,test,storeys-6-8,Storeys,1,6,8,earlier,"Storeys: 3, 4, 5, 6, 7, 8,", 9, 9,1,-4.071539
+qwen_13,test,storeys-6-10,Storeys,1,6,10,earlier,"Storeys: 5, 6, 7, 8, 9, 10,", 11, 11,1,-2.840518
+qwen_13,test,storeys-6-11,Storeys,1,6,11,earlier,"Storeys: 6, 7, 8, 9, 10, 11,", 12, 12,1,-4.051593
+qwen_13,test,storeys-6-12,Storeys,1,6,12,skip,"Storeys: 7, 8, 9, 10, 11, 12,", 14, 14,1,0.043770
+qwen_13,test,page-numbers-3-8,Page numbers,0,3,8,earlier,"Page numbers: 6, 7, 8,", 9, 9,1,-3.938286
+qwen_13,test,page-numbers-3-10,Page numbers,0,3,10,earlier,"Page numbers: 8, 9, 10,", 11, 11,1,-3.123218
+qwen_13,test,page-numbers-3-11,Page numbers,0,3,11,earlier,"Page numbers: 9, 10, 11,", 12, 12,1,-4.380735
+qwen_13,test,page-numbers-3-12,Page numbers,0,3,12,keep,"Page numbers: 10, 11, 12,", 13, 14,0,0.912840
+qwen_13,test,page-numbers-4-8,Page numbers,0,4,8,earlier,"Page numbers: 5, 6, 7, 8,", 9, 9,1,-4.471484
+qwen_13,test,page-numbers-4-10,Page numbers,0,4,10,earlier,"Page numbers: 7, 8, 9, 10,", 11, 11,1,-3.543512
+qwen_13,test,page-numbers-4-11,Page numbers,0,4,11,earlier,"Page numbers: 8, 9, 10, 11,", 12, 12,1,-4.894026
+qwen_13,test,page-numbers-4-12,Page numbers,0,4,12,keep,"Page numbers: 9, 10, 11, 12,", 13, 13,1,-0.088183
+qwen_13,test,page-numbers-6-8,Page numbers,0,6,8,earlier,"Page numbers: 3, 4, 5, 6, 7, 8,", 9, 9,1,-4.108072
+qwen_13,test,page-numbers-6-10,Page numbers,0,6,10,earlier,"Page numbers: 5, 6, 7, 8, 9, 10,", 11, 11,1,-3.087867
+qwen_13,test,page-numbers-6-11,Page numbers,0,6,11,earlier,"Page numbers: 6, 7, 8, 9, 10, 11,", 12, 12,1,-4.404885
+qwen_13,test,page-numbers-6-12,Page numbers,0,6,12,keep,"Page numbers: 7, 8, 9, 10, 11, 12,", 13, 14,0,0.317547
+qwen_13,test,tickets-3-8,Tickets,0,3,8,earlier,"Tickets: 6, 7, 8,", 9, 9,1,-4.216852
+qwen_13,test,tickets-3-10,Tickets,0,3,10,earlier,"Tickets: 8, 9, 10,", 11, 11,1,-3.325389
+qwen_13,test,tickets-3-11,Tickets,0,3,11,earlier,"Tickets: 9, 10, 11,", 12, 12,1,-4.230663
+qwen_13,test,tickets-3-12,Tickets,0,3,12,keep,"Tickets: 10, 11, 12,", 13, 14,0,0.637405
+qwen_13,test,tickets-4-8,Tickets,0,4,8,earlier,"Tickets: 5, 6, 7, 8,", 9, 9,1,-5.429383
+qwen_13,test,tickets-4-10,Tickets,0,4,10,earlier,"Tickets: 7, 8, 9, 10,", 11, 11,1,-4.345703
+qwen_13,test,tickets-4-11,Tickets,0,4,11,earlier,"Tickets: 8, 9, 10, 11,", 12, 12,1,-5.457731
+qwen_13,test,tickets-4-12,Tickets,0,4,12,keep,"Tickets: 9, 10, 11, 12,", 13, 13,1,-0.249560
+qwen_13,test,tickets-6-8,Tickets,0,6,8,earlier,"Tickets: 3, 4, 5, 6, 7, 8,", 9, 9,1,-5.333847
+qwen_13,test,tickets-6-10,Tickets,0,6,10,earlier,"Tickets: 5, 6, 7, 8, 9, 10,", 11, 11,1,-3.904057
+qwen_13,test,tickets-6-11,Tickets,0,6,11,earlier,"Tickets: 6, 7, 8, 9, 10, 11,", 12, 12,1,-5.281189
+qwen_13,test,tickets-6-12,Tickets,0,6,12,keep,"Tickets: 7, 8, 9, 10, 11, 12,", 13, 13,1,-0.166260
+qwen_13,test,seats-3-8,Seats,0,3,8,earlier,"Seats: 6, 7, 8,", 9, 9,1,-3.229601
+qwen_13,test,seats-3-10,Seats,0,3,10,earlier,"Seats: 8, 9, 10,", 11, 11,1,-2.530605
+qwen_13,test,seats-3-11,Seats,0,3,11,earlier,"Seats: 9, 10, 11,", 12, 12,1,-3.663891
+qwen_13,test,seats-3-12,Seats,0,3,12,keep,"Seats: 10, 11, 12,", 13, 14,0,0.949653
+qwen_13,test,seats-4-8,Seats,0,4,8,earlier,"Seats: 5, 6, 7, 8,", 9, 9,1,-4.075454
+qwen_13,test,seats-4-10,Seats,0,4,10,earlier,"Seats: 7, 8, 9, 10,", 11, 11,1,-3.151903
+qwen_13,test,seats-4-11,Seats,0,4,11,earlier,"Seats: 8, 9, 10, 11,", 12, 12,1,-4.384694
+qwen_13,test,seats-4-12,Seats,0,4,12,keep,"Seats: 9, 10, 11, 12,", 13, 14,0,0.291058
+qwen_13,test,seats-6-8,Seats,0,6,8,earlier,"Seats: 3, 4, 5, 6, 7, 8,", 9, 9,1,-3.701311
+qwen_13,test,seats-6-10,Seats,0,6,10,earlier,"Seats: 5, 6, 7, 8, 9, 10,", 11, 11,1,-2.856333
+qwen_13,test,seats-6-11,Seats,0,6,11,earlier,"Seats: 6, 7, 8, 9, 10, 11,", 12, 12,1,-4.283734
+qwen_13,test,seats-6-12,Seats,0,6,12,keep,"Seats: 7, 8, 9, 10, 11, 12,", 13, 14,0,0.225637
+qwen_37,test,building-floors-3-8,Building floors,1,3,8,earlier,"Building floors: 6, 7, 8,", 9, 9,1,-4.782794
+qwen_37,test,building-floors-3-10,Building floors,1,3,10,earlier,"Building floors: 8, 9, 10,", 11, 11,1,-3.558792
+qwen_37,test,building-floors-3-11,Building floors,1,3,11,earlier,"Building floors: 9, 10, 11,", 12, 12,1,-3.685123
+qwen_37,test,building-floors-3-12,Building floors,1,3,12,skip,"Building floors: 10, 11, 12,", 14, 13,0,-2.297671
+qwen_37,test,building-floors-4-8,Building floors,1,4,8,earlier,"Building floors: 5, 6, 7, 8,", 9, 9,1,-6.465073
+qwen_37,test,building-floors-4-10,Building floors,1,4,10,earlier,"Building floors: 7, 8, 9, 10,", 11, 11,1,-4.381899
+qwen_37,test,building-floors-4-11,Building floors,1,4,11,earlier,"Building floors: 8, 9, 10, 11,", 12, 12,1,-4.441405
+qwen_37,test,building-floors-4-12,Building floors,1,4,12,skip,"Building floors: 9, 10, 11, 12,", 14, 13,0,-3.077325
+qwen_37,test,building-floors-6-8,Building floors,1,6,8,earlier,"Building floors: 3, 4, 5, 6, 7, 8,", 9, 9,1,-5.952108
+qwen_37,test,building-floors-6-10,Building floors,1,6,10,earlier,"Building floors: 5, 6, 7, 8, 9, 10,", 11, 11,1,-4.273808
+qwen_37,test,building-floors-6-11,Building floors,1,6,11,earlier,"Building floors: 6, 7, 8, 9, 10, 11,", 12, 12,1,-4.576954
+qwen_37,test,building-floors-6-12,Building floors,1,6,12,skip,"Building floors: 7, 8, 9, 10, 11, 12,", 14, 13,0,-3.362393
+qwen_37,test,office-floors-3-8,Office floors,1,3,8,earlier,"Office floors: 6, 7, 8,", 9, 9,1,-5.191468
+qwen_37,test,office-floors-3-10,Office floors,1,3,10,earlier,"Office floors: 8, 9, 10,", 11, 11,1,-3.708356
+qwen_37,test,office-floors-3-11,Office floors,1,3,11,earlier,"Office floors: 9, 10, 11,", 12, 12,1,-3.934285
+qwen_37,test,office-floors-3-12,Office floors,1,3,12,skip,"Office floors: 10, 11, 12,", 14, 13,0,-2.634169
+qwen_37,test,office-floors-4-8,Office floors,1,4,8,earlier,"Office floors: 5, 6, 7, 8,", 9, 9,1,-6.197946
+qwen_37,test,office-floors-4-10,Office floors,1,4,10,earlier,"Office floors: 7, 8, 9, 10,", 11, 11,1,-4.369439
+qwen_37,test,office-floors-4-11,Office floors,1,4,11,earlier,"Office floors: 8, 9, 10, 11,", 12, 12,1,-4.604849
+qwen_37,test,office-floors-4-12,Office floors,1,4,12,skip,"Office floors: 9, 10, 11, 12,", 14, 13,0,-3.137978
+qwen_37,test,office-floors-6-8,Office floors,1,6,8,earlier,"Office floors: 3, 4, 5, 6, 7, 8,", 9, 9,1,-6.228577
+qwen_37,test,office-floors-6-10,Office floors,1,6,10,earlier,"Office floors: 5, 6, 7, 8, 9, 10,", 11, 11,1,-4.326554
+qwen_37,test,office-floors-6-11,Office floors,1,6,11,earlier,"Office floors: 6, 7, 8, 9, 10, 11,", 12, 12,1,-4.595325
+qwen_37,test,office-floors-6-12,Office floors,1,6,12,skip,"Office floors: 7, 8, 9, 10, 11, 12,", 14, 13,0,-3.479433
+qwen_37,test,storeys-3-8,Storeys,1,3,8,earlier,"Storeys: 6, 7, 8,", 9, 9,1,-5.277112
+qwen_37,test,storeys-3-10,Storeys,1,3,10,earlier,"Storeys: 8, 9, 10,", 11, 11,1,-3.953569
+qwen_37,test,storeys-3-11,Storeys,1,3,11,earlier,"Storeys: 9, 10, 11,", 12, 12,1,-3.725632
+qwen_37,test,storeys-3-12,Storeys,1,3,12,skip,"Storeys: 10, 11, 12,", 14, 13,0,-2.568031
+qwen_37,test,storeys-4-8,Storeys,1,4,8,earlier,"Storeys: 5, 6, 7, 8,", 9, 9,1,-5.772192
+qwen_37,test,storeys-4-10,Storeys,1,4,10,earlier,"Storeys: 7, 8, 9, 10,", 11, 11,1,-4.560397
+qwen_37,test,storeys-4-11,Storeys,1,4,11,earlier,"Storeys: 8, 9, 10, 11,", 12, 12,1,-4.302468
+qwen_37,test,storeys-4-12,Storeys,1,4,12,skip,"Storeys: 9, 10, 11, 12,", 14, 13,0,-3.459280
+qwen_37,test,storeys-6-8,Storeys,1,6,8,earlier,"Storeys: 3, 4, 5, 6, 7, 8,", 9, 9,1,-6.096249
+qwen_37,test,storeys-6-10,Storeys,1,6,10,earlier,"Storeys: 5, 6, 7, 8, 9, 10,", 11, 11,1,-4.231636
+qwen_37,test,storeys-6-11,Storeys,1,6,11,earlier,"Storeys: 6, 7, 8, 9, 10, 11,", 12, 12,1,-4.303352
+qwen_37,test,storeys-6-12,Storeys,1,6,12,skip,"Storeys: 7, 8, 9, 10, 11, 12,", 14, 13,0,-3.666723
+qwen_37,test,page-numbers-3-8,Page numbers,0,3,8,earlier,"Page numbers: 6, 7, 8,", 9, 9,1,-5.927643
+qwen_37,test,page-numbers-3-10,Page numbers,0,3,10,earlier,"Page numbers: 8, 9, 10,", 11, 11,1,-4.374012
+qwen_37,test,page-numbers-3-11,Page numbers,0,3,11,earlier,"Page numbers: 9, 10, 11,", 12, 12,1,-4.055268
+qwen_37,test,page-numbers-3-12,Page numbers,0,3,12,keep,"Page numbers: 10, 11, 12,", 13, 13,1,-2.827509
+qwen_37,test,page-numbers-4-8,Page numbers,0,4,8,earlier,"Page numbers: 5, 6, 7, 8,", 9, 9,1,-6.526213
+qwen_37,test,page-numbers-4-10,Page numbers,0,4,10,earlier,"Page numbers: 7, 8, 9, 10,", 11, 11,1,-4.898062
+qwen_37,test,page-numbers-4-11,Page numbers,0,4,11,earlier,"Page numbers: 8, 9, 10, 11,", 12, 12,1,-4.571864
+qwen_37,test,page-numbers-4-12,Page numbers,0,4,12,keep,"Page numbers: 9, 10, 11, 12,", 13, 13,1,-3.540007
+qwen_37,test,page-numbers-6-8,Page numbers,0,6,8,earlier,"Page numbers: 3, 4, 5, 6, 7, 8,", 9, 9,1,-6.211777
+qwen_37,test,page-numbers-6-10,Page numbers,0,6,10,earlier,"Page numbers: 5, 6, 7, 8, 9, 10,", 11, 11,1,-4.500094
+qwen_37,test,page-numbers-6-11,Page numbers,0,6,11,earlier,"Page numbers: 6, 7, 8, 9, 10, 11,", 12, 12,1,-4.349257
+qwen_37,test,page-numbers-6-12,Page numbers,0,6,12,keep,"Page numbers: 7, 8, 9, 10, 11, 12,", 13, 13,1,-3.604159
+qwen_37,test,tickets-3-8,Tickets,0,3,8,earlier,"Tickets: 6, 7, 8,", 9, 9,1,-6.019093
+qwen_37,test,tickets-3-10,Tickets,0,3,10,earlier,"Tickets: 8, 9, 10,", 11, 11,1,-4.439300
+qwen_37,test,tickets-3-11,Tickets,0,3,11,earlier,"Tickets: 9, 10, 11,", 12, 12,1,-4.079029
+qwen_37,test,tickets-3-12,Tickets,0,3,12,keep,"Tickets: 10, 11, 12,", 13, 13,1,-3.199748
+qwen_37,test,tickets-4-8,Tickets,0,4,8,earlier,"Tickets: 5, 6, 7, 8,", 9, 9,1,-7.332498
+qwen_37,test,tickets-4-10,Tickets,0,4,10,earlier,"Tickets: 7, 8, 9, 10,", 11, 11,1,-5.585513
+qwen_37,test,tickets-4-11,Tickets,0,4,11,earlier,"Tickets: 8, 9, 10, 11,", 12, 12,1,-5.143774
+qwen_37,test,tickets-4-12,Tickets,0,4,12,keep,"Tickets: 9, 10, 11, 12,", 13, 13,1,-4.124988
+qwen_37,test,tickets-6-8,Tickets,0,6,8,earlier,"Tickets: 3, 4, 5, 6, 7, 8,", 9, 9,1,-7.325558
+qwen_37,test,tickets-6-10,Tickets,0,6,10,earlier,"Tickets: 5, 6, 7, 8, 9, 10,", 11, 11,1,-5.296653
+qwen_37,test,tickets-6-11,Tickets,0,6,11,earlier,"Tickets: 6, 7, 8, 9, 10, 11,", 12, 12,1,-5.141281
+qwen_37,test,tickets-6-12,Tickets,0,6,12,keep,"Tickets: 7, 8, 9, 10, 11, 12,", 13, 13,1,-4.418179
+qwen_37,test,seats-3-8,Seats,0,3,8,earlier,"Seats: 6, 7, 8,", 9, 9,1,-5.156065
+qwen_37,test,seats-3-10,Seats,0,3,10,earlier,"Seats: 8, 9, 10,", 11, 11,1,-3.782745
+qwen_37,test,seats-3-11,Seats,0,3,11,earlier,"Seats: 9, 10, 11,", 12, 12,1,-3.552359
+qwen_37,test,seats-3-12,Seats,0,3,12,keep,"Seats: 10, 11, 12,", 13, 13,1,-2.674633
+qwen_37,test,seats-4-8,Seats,0,4,8,earlier,"Seats: 5, 6, 7, 8,", 9, 9,1,-6.074199
+qwen_37,test,seats-4-10,Seats,0,4,10,earlier,"Seats: 7, 8, 9, 10,", 11, 11,1,-4.512671
+qwen_37,test,seats-4-11,Seats,0,4,11,earlier,"Seats: 8, 9, 10, 11,", 12, 12,1,-4.233137
+qwen_37,test,seats-4-12,Seats,0,4,12,keep,"Seats: 9, 10, 11, 12,", 13, 13,1,-3.405271
+qwen_37,test,seats-6-8,Seats,0,6,8,earlier,"Seats: 3, 4, 5, 6, 7, 8,", 9, 9,1,-5.770258
+qwen_37,test,seats-6-10,Seats,0,6,10,earlier,"Seats: 5, 6, 7, 8, 9, 10,", 11, 11,1,-4.290648
+qwen_37,test,seats-6-11,Seats,0,6,11,earlier,"Seats: 6, 7, 8, 9, 10, 11,", 12, 12,1,-4.308486
+qwen_37,test,seats-6-12,Seats,0,6,12,keep,"Seats: 7, 8, 9, 10, 11, 12,", 13, 13,1,-3.732531
+qwen_73,test,building-floors-3-8,Building floors,1,3,8,earlier,"Building floors: 6, 7, 8,", 9, 9,1,-3.187499
+qwen_73,test,building-floors-3-10,Building floors,1,3,10,earlier,"Building floors: 8, 9, 10,", 11, 11,1,-2.338729
+qwen_73,test,building-floors-3-11,Building floors,1,3,11,earlier,"Building floors: 9, 10, 11,", 12, 12,1,-1.621276
+qwen_73,test,building-floors-3-12,Building floors,1,3,12,skip,"Building floors: 10, 11, 12,", 14, 13,0,-0.535771
+qwen_73,test,building-floors-4-8,Building floors,1,4,8,earlier,"Building floors: 5, 6, 7, 8,", 9, 9,1,-4.667341
+qwen_73,test,building-floors-4-10,Building floors,1,4,10,earlier,"Building floors: 7, 8, 9, 10,", 11, 11,1,-3.217073
+qwen_73,test,building-floors-4-11,Building floors,1,4,11,earlier,"Building floors: 8, 9, 10, 11,", 12, 12,1,-2.169430
+qwen_73,test,building-floors-4-12,Building floors,1,4,12,skip,"Building floors: 9, 10, 11, 12,", 14, 13,0,-0.957140
+qwen_73,test,building-floors-6-8,Building floors,1,6,8,earlier,"Building floors: 3, 4, 5, 6, 7, 8,", 9, 9,1,-4.185742
+qwen_73,test,building-floors-6-10,Building floors,1,6,10,earlier,"Building floors: 5, 6, 7, 8, 9, 10,", 11, 11,1,-2.945958
+qwen_73,test,building-floors-6-11,Building floors,1,6,11,earlier,"Building floors: 6, 7, 8, 9, 10, 11,", 12, 12,1,-2.429748
+qwen_73,test,building-floors-6-12,Building floors,1,6,12,skip,"Building floors: 7, 8, 9, 10, 11, 12,", 14, 13,0,-1.476522
+qwen_73,test,office-floors-3-8,Office floors,1,3,8,earlier,"Office floors: 6, 7, 8,", 9, 9,1,-3.631993
+qwen_73,test,office-floors-3-10,Office floors,1,3,10,earlier,"Office floors: 8, 9, 10,", 11, 11,1,-2.473438
+qwen_73,test,office-floors-3-11,Office floors,1,3,11,earlier,"Office floors: 9, 10, 11,", 12, 12,1,-1.793730
+qwen_73,test,office-floors-3-12,Office floors,1,3,12,skip,"Office floors: 10, 11, 12,", 14, 13,0,-0.905079
+qwen_73,test,office-floors-4-8,Office floors,1,4,8,earlier,"Office floors: 5, 6, 7, 8,", 9, 9,1,-4.489489
+qwen_73,test,office-floors-4-10,Office floors,1,4,10,earlier,"Office floors: 7, 8, 9, 10,", 11, 11,1,-3.185477
+qwen_73,test,office-floors-4-11,Office floors,1,4,11,earlier,"Office floors: 8, 9, 10, 11,", 12, 12,1,-2.345286
+qwen_73,test,office-floors-4-12,Office floors,1,4,12,skip,"Office floors: 9, 10, 11, 12,", 14, 13,0,-1.133556
+qwen_73,test,office-floors-6-8,Office floors,1,6,8,earlier,"Office floors: 3, 4, 5, 6, 7, 8,", 9, 9,1,-4.578515
+qwen_73,test,office-floors-6-10,Office floors,1,6,10,earlier,"Office floors: 5, 6, 7, 8, 9, 10,", 11, 11,1,-3.161168
+qwen_73,test,office-floors-6-11,Office floors,1,6,11,earlier,"Office floors: 6, 7, 8, 9, 10, 11,", 12, 12,1,-2.405201
+qwen_73,test,office-floors-6-12,Office floors,1,6,12,skip,"Office floors: 7, 8, 9, 10, 11, 12,", 14, 13,0,-1.567580
+qwen_73,test,storeys-3-8,Storeys,1,3,8,earlier,"Storeys: 6, 7, 8,", 9, 9,1,-4.094282
+qwen_73,test,storeys-3-10,Storeys,1,3,10,earlier,"Storeys: 8, 9, 10,", 11, 11,1,-3.074839
+qwen_73,test,storeys-3-11,Storeys,1,3,11,earlier,"Storeys: 9, 10, 11,", 12, 12,1,-1.821984
+qwen_73,test,storeys-3-12,Storeys,1,3,12,skip,"Storeys: 10, 11, 12,", 14, 13,0,-1.303887
+qwen_73,test,storeys-4-8,Storeys,1,4,8,earlier,"Storeys: 5, 6, 7, 8,", 9, 9,1,-4.408698
+qwen_73,test,storeys-4-10,Storeys,1,4,10,earlier,"Storeys: 7, 8, 9, 10,", 11, 11,1,-3.725620
+qwen_73,test,storeys-4-11,Storeys,1,4,11,earlier,"Storeys: 8, 9, 10, 11,", 12, 12,1,-2.280422
+qwen_73,test,storeys-4-12,Storeys,1,4,12,skip,"Storeys: 9, 10, 11, 12,", 14, 13,0,-1.748225
+qwen_73,test,storeys-6-8,Storeys,1,6,8,earlier,"Storeys: 3, 4, 5, 6, 7, 8,", 9, 9,1,-4.698834
+qwen_73,test,storeys-6-10,Storeys,1,6,10,earlier,"Storeys: 5, 6, 7, 8, 9, 10,", 11, 11,1,-3.333035
+qwen_73,test,storeys-6-11,Storeys,1,6,11,earlier,"Storeys: 6, 7, 8, 9, 10, 11,", 12, 12,1,-2.267837
+qwen_73,test,storeys-6-12,Storeys,1,6,12,skip,"Storeys: 7, 8, 9, 10, 11, 12,", 14, 13,0,-1.988869
+qwen_73,test,page-numbers-3-8,Page numbers,0,3,8,earlier,"Page numbers: 6, 7, 8,", 9, 9,1,-5.236733
+qwen_73,test,page-numbers-3-10,Page numbers,0,3,10,earlier,"Page numbers: 8, 9, 10,", 11, 11,1,-4.166536
+qwen_73,test,page-numbers-3-11,Page numbers,0,3,11,earlier,"Page numbers: 9, 10, 11,", 12, 12,1,-2.510799
+qwen_73,test,page-numbers-3-12,Page numbers,0,3,12,keep,"Page numbers: 10, 11, 12,", 13, 13,1,-2.122293
+qwen_73,test,page-numbers-4-8,Page numbers,0,4,8,earlier,"Page numbers: 5, 6, 7, 8,", 9, 9,1,-5.507279
+qwen_73,test,page-numbers-4-10,Page numbers,0,4,10,earlier,"Page numbers: 7, 8, 9, 10,", 11, 11,1,-4.630924
+qwen_73,test,page-numbers-4-11,Page numbers,0,4,11,earlier,"Page numbers: 8, 9, 10, 11,", 12, 12,1,-2.804736
+qwen_73,test,page-numbers-4-12,Page numbers,0,4,12,keep,"Page numbers: 9, 10, 11, 12,", 13, 13,1,-2.223072
+qwen_73,test,page-numbers-6-8,Page numbers,0,6,8,earlier,"Page numbers: 3, 4, 5, 6, 7, 8,", 9, 9,1,-5.086027
+qwen_73,test,page-numbers-6-10,Page numbers,0,6,10,earlier,"Page numbers: 5, 6, 7, 8, 9, 10,", 11, 11,1,-4.028918
+qwen_73,test,page-numbers-6-11,Page numbers,0,6,11,earlier,"Page numbers: 6, 7, 8, 9, 10, 11,", 12, 12,1,-2.613106
+qwen_73,test,page-numbers-6-12,Page numbers,0,6,12,keep,"Page numbers: 7, 8, 9, 10, 11, 12,", 13, 13,1,-2.388343
+qwen_73,test,tickets-3-8,Tickets,0,3,8,earlier,"Tickets: 6, 7, 8,", 9, 9,1,-4.419716
+qwen_73,test,tickets-3-10,Tickets,0,3,10,earlier,"Tickets: 8, 9, 10,", 11, 11,1,-3.148777
+qwen_73,test,tickets-3-11,Tickets,0,3,11,earlier,"Tickets: 9, 10, 11,", 12, 12,1,-1.590790
+qwen_73,test,tickets-3-12,Tickets,0,3,12,keep,"Tickets: 10, 11, 12,", 13, 13,1,-1.176668
+qwen_73,test,tickets-4-8,Tickets,0,4,8,earlier,"Tickets: 5, 6, 7, 8,", 9, 9,1,-5.566946
+qwen_73,test,tickets-4-10,Tickets,0,4,10,earlier,"Tickets: 7, 8, 9, 10,", 11, 11,1,-4.317266
+qwen_73,test,tickets-4-11,Tickets,0,4,11,earlier,"Tickets: 8, 9, 10, 11,", 12, 12,1,-2.399702
+qwen_73,test,tickets-4-12,Tickets,0,4,12,keep,"Tickets: 9, 10, 11, 12,", 13, 13,1,-1.601819
+qwen_73,test,tickets-6-8,Tickets,0,6,8,earlier,"Tickets: 3, 4, 5, 6, 7, 8,", 9, 9,1,-5.483963
+qwen_73,test,tickets-6-10,Tickets,0,6,10,earlier,"Tickets: 5, 6, 7, 8, 9, 10,", 11, 11,1,-3.847805
+qwen_73,test,tickets-6-11,Tickets,0,6,11,earlier,"Tickets: 6, 7, 8, 9, 10, 11,", 12, 12,1,-2.566725
+qwen_73,test,tickets-6-12,Tickets,0,6,12,keep,"Tickets: 7, 8, 9, 10, 11, 12,", 13, 13,1,-2.152589
+qwen_73,test,seats-3-8,Seats,0,3,8,earlier,"Seats: 6, 7, 8,", 9, 9,1,-3.841750
+qwen_73,test,seats-3-10,Seats,0,3,10,earlier,"Seats: 8, 9, 10,", 11, 11,1,-2.781466
+qwen_73,test,seats-3-11,Seats,0,3,11,earlier,"Seats: 9, 10, 11,", 12, 12,1,-1.557671
+qwen_73,test,seats-3-12,Seats,0,3,12,keep,"Seats: 10, 11, 12,", 13, 13,1,-1.218985
+qwen_73,test,seats-4-8,Seats,0,4,8,earlier,"Seats: 5, 6, 7, 8,", 9, 9,1,-4.570468
+qwen_73,test,seats-4-10,Seats,0,4,10,earlier,"Seats: 7, 8, 9, 10,", 11, 11,1,-3.472406
+qwen_73,test,seats-4-11,Seats,0,4,11,earlier,"Seats: 8, 9, 10, 11,", 12, 12,1,-2.002691
+qwen_73,test,seats-4-12,Seats,0,4,12,keep,"Seats: 9, 10, 11, 12,", 13, 13,1,-1.550943
+qwen_73,test,seats-6-8,Seats,0,6,8,earlier,"Seats: 3, 4, 5, 6, 7, 8,", 9, 9,1,-4.077926
+qwen_73,test,seats-6-10,Seats,0,6,10,earlier,"Seats: 5, 6, 7, 8, 9, 10,", 11, 11,1,-3.106660
+qwen_73,test,seats-6-11,Seats,0,6,11,earlier,"Seats: 6, 7, 8, 9, 10, 11,", 12, 12,1,-2.019610
+qwen_73,test,seats-6-12,Seats,0,6,12,keep,"Seats: 7, 8, 9, 10, 11, 12,", 13, 13,1,-1.882675
